@@ -1,0 +1,922 @@
+{
+  "repo_source": ".",
+  "repo_fingerprint": "c8f5a79731a5d885f66d2a0b02435d575fb68ed2",
+  "generator_version": "1.0.0",
+  "timestamp_start": "2025-11-18T07:59:04.022938",
+  "files_scanned": 106,
+  "docs_created": 273,
+  "bytes_written": 4058651,
+  "file_map": {
+    "requirements.txt": {
+      "type": "text",
+      "size": 157,
+      "docs": "requirements.txt_docs.md",
+      "keywords": "requirements.txt_kw.md"
+    },
+    "setup.cfg": {
+      "type": "config",
+      "size": 1351,
+      "docs": "setup.cfg_docs.md",
+      "keywords": "setup.cfg_kw.md"
+    },
+    "README.md": {
+      "type": "markdown",
+      "size": 2663,
+      "docs": "README.md_docs.md",
+      "keywords": "README.md_kw.md"
+    },
+    "shell.nix": {
+      "type": "nix",
+      "size": 532,
+      "docs": "shell.nix_docs.md",
+      "keywords": "shell.nix_kw.md"
+    },
+    "CHANGELOG.md": {
+      "type": "markdown",
+      "size": 797,
+      "docs": "CHANGELOG.md_docs.md",
+      "keywords": "CHANGELOG.md_kw.md"
+    },
+    "LICENSE": {
+      "type": "text",
+      "size": 11356,
+      "docs": "LICENSE_docs.md",
+      "keywords": "LICENSE_kw.md"
+    },
+    "CHANGELOG.rst": {
+      "type": "text",
+      "size": 2024,
+      "docs": "CHANGELOG.rst_docs.md",
+      "keywords": "CHANGELOG.rst_kw.md"
+    },
+    "pyproject.toml": {
+      "type": "toml",
+      "size": 2816,
+      "docs": "pyproject.toml_docs.md",
+      "keywords": "pyproject.toml_kw.md"
+    },
+    "justfile": {
+      "type": "text",
+      "size": 1152,
+      "docs": "justfile_docs.md",
+      "keywords": "justfile_kw.md"
+    },
+    "docs_generator.py": {
+      "type": "python",
+      "size": 27856,
+      "docs": "docs_generator.py_docs.md",
+      "keywords": "docs_generator.py_kw.md"
+    },
+    "absbox/exception.py": {
+      "type": "python",
+      "size": 849,
+      "docs": "absbox/exception.py_docs.md",
+      "keywords": "absbox/exception.py_kw.md"
+    },
+    "absbox/library.py": {
+      "type": "python",
+      "size": 8844,
+      "docs": "absbox/library.py_docs.md",
+      "keywords": "absbox/library.py_kw.md"
+    },
+    "absbox/__init__.py": {
+      "type": "python",
+      "size": 1085,
+      "docs": "absbox/__init__.py_docs.md",
+      "keywords": "absbox/__init__.py_kw.md"
+    },
+    "absbox/rootFinder.py": {
+      "type": "python",
+      "size": 1842,
+      "docs": "absbox/rootFinder.py_docs.md",
+      "keywords": "absbox/rootFinder.py_kw.md"
+    },
+    "absbox/client.py": {
+      "type": "python",
+      "size": 35649,
+      "docs": "absbox/client.py_docs.md",
+      "keywords": "absbox/client.py_kw.md"
+    },
+    "absbox/client test.ipynb": {
+      "type": "jupyter",
+      "size": 1294,
+      "docs": "absbox/client test.ipynb_docs.md",
+      "keywords": "absbox/client test.ipynb_kw.md"
+    },
+    "absbox/report.py": {
+      "type": "python",
+      "size": 6769,
+      "docs": "absbox/report.py_docs.md",
+      "keywords": "absbox/report.py_kw.md"
+    },
+    "absbox/deal.py": {
+      "type": "python",
+      "size": 3877,
+      "docs": "absbox/deal.py_docs.md",
+      "keywords": "absbox/deal.py_kw.md"
+    },
+    "absbox/validation.py": {
+      "type": "python",
+      "size": 1462,
+      "docs": "absbox/validation.py_docs.md",
+      "keywords": "absbox/validation.py_kw.md"
+    },
+    "absbox/tests/config.json": {
+      "type": "json",
+      "size": 49,
+      "docs": "absbox/tests/config.json_docs.md",
+      "keywords": "absbox/tests/config.json_kw.md"
+    },
+    "absbox/tests/__init__.py": {
+      "type": "python",
+      "size": 0,
+      "docs": "absbox/tests/__init__.py_docs.md",
+      "keywords": "absbox/tests/__init__.py_kw.md"
+    },
+    "absbox/tests/releaseChecker.py": {
+      "type": "python",
+      "size": 3205,
+      "docs": "absbox/tests/releaseChecker.py_docs.md",
+      "keywords": "absbox/tests/releaseChecker.py_kw.md"
+    },
+    "absbox/tests/test_regression.py": {
+      "type": "python",
+      "size": 203,
+      "docs": "absbox/tests/test_regression.py_docs.md",
+      "keywords": "absbox/tests/test_regression.py_kw.md"
+    },
+    "absbox/tests/test_case.txt": {
+      "type": "text",
+      "size": 718,
+      "docs": "absbox/tests/test_case.txt_docs.md",
+      "keywords": "absbox/tests/test_case.txt_kw.md"
+    },
+    "absbox/tests/test_nb_regression.py": {
+      "type": "python",
+      "size": 867,
+      "docs": "absbox/tests/test_nb_regression.py_docs.md",
+      "keywords": "absbox/tests/test_nb_regression.py_kw.md"
+    },
+    "absbox/tests/clean_benchmark.sh": {
+      "type": "shell",
+      "size": 193,
+      "docs": "absbox/tests/clean_benchmark.sh_docs.md",
+      "keywords": "absbox/tests/clean_benchmark.sh_kw.md"
+    },
+    "absbox/tests/regression/__init__.py": {
+      "type": "python",
+      "size": 0,
+      "docs": "absbox/tests/regression/__init__.py_docs.md",
+      "keywords": "absbox/tests/regression/__init__.py_kw.md"
+    },
+    "absbox/tests/regression/pool.py": {
+      "type": "python",
+      "size": 176,
+      "docs": "absbox/tests/regression/pool.py_docs.md",
+      "keywords": "absbox/tests/regression/pool.py_kw.md"
+    },
+    "absbox/tests/regression/test_main.py": {
+      "type": "python",
+      "size": 47190,
+      "docs": "absbox/tests/regression/test_main.py_docs.md",
+      "keywords": "absbox/tests/regression/test_main.py_kw.md"
+    },
+    "absbox/tests/regression/assets.py": {
+      "type": "python",
+      "size": 1059,
+      "docs": "absbox/tests/regression/assets.py_docs.md",
+      "keywords": "absbox/tests/regression/assets.py_kw.md"
+    },
+    "absbox/tests/regression/deals.py": {
+      "type": "python",
+      "size": 38764,
+      "docs": "absbox/tests/regression/deals.py_docs.md",
+      "keywords": "absbox/tests/regression/deals.py_kw.md"
+    },
+    "absbox/tests/benchmark/__init__.py": {
+      "type": "python",
+      "size": 0,
+      "docs": "absbox/tests/benchmark/__init__.py_docs.md",
+      "keywords": "absbox/tests/benchmark/__init__.py_kw.md"
+    },
+    "absbox/tests/benchmark/us/test05.py": {
+      "type": "python",
+      "size": 2139,
+      "docs": "absbox/tests/benchmark/us/test05.py_docs.md",
+      "keywords": "absbox/tests/benchmark/us/test05.py_kw.md"
+    },
+    "absbox/tests/benchmark/us/float_bond.py": {
+      "type": "python",
+      "size": 1931,
+      "docs": "absbox/tests/benchmark/us/float_bond.py_docs.md",
+      "keywords": "absbox/tests/benchmark/us/float_bond.py_kw.md"
+    },
+    "absbox/tests/benchmark/us/test08.py": {
+      "type": "python",
+      "size": 3379,
+      "docs": "absbox/tests/benchmark/us/test08.py_docs.md",
+      "keywords": "absbox/tests/benchmark/us/test08.py_kw.md"
+    },
+    "absbox/tests/benchmark/us/test01.py": {
+      "type": "python",
+      "size": 1595,
+      "docs": "absbox/tests/benchmark/us/test01.py_docs.md",
+      "keywords": "absbox/tests/benchmark/us/test01.py_kw.md"
+    },
+    "absbox/tests/benchmark/us/test02.py": {
+      "type": "python",
+      "size": 2621,
+      "docs": "absbox/tests/benchmark/us/test02.py_docs.md",
+      "keywords": "absbox/tests/benchmark/us/test02.py_kw.md"
+    },
+    "absbox/tests/benchmark/us/arm_sample.py": {
+      "type": "python",
+      "size": 1290,
+      "docs": "absbox/tests/benchmark/us/arm_sample.py_docs.md",
+      "keywords": "absbox/tests/benchmark/us/arm_sample.py_kw.md"
+    },
+    "absbox/tests/benchmark/us/test04.py": {
+      "type": "python",
+      "size": 1671,
+      "docs": "absbox/tests/benchmark/us/test04.py_docs.md",
+      "keywords": "absbox/tests/benchmark/us/test04.py_kw.md"
+    },
+    "absbox/tests/benchmark/us/test07.py": {
+      "type": "python",
+      "size": 8472,
+      "docs": "absbox/tests/benchmark/us/test07.py_docs.md",
+      "keywords": "absbox/tests/benchmark/us/test07.py_kw.md"
+    },
+    "absbox/tests/benchmark/us/stepup_sample.py": {
+      "type": "python",
+      "size": 1594,
+      "docs": "absbox/tests/benchmark/us/stepup_sample.py_docs.md",
+      "keywords": "absbox/tests/benchmark/us/stepup_sample.py_kw.md"
+    },
+    "absbox/tests/benchmark/us/test06.py": {
+      "type": "python",
+      "size": 2136,
+      "docs": "absbox/tests/benchmark/us/test06.py_docs.md",
+      "keywords": "absbox/tests/benchmark/us/test06.py_kw.md"
+    },
+    "absbox/tests/benchmark/us/test03.py": {
+      "type": "python",
+      "size": 1966,
+      "docs": "absbox/tests/benchmark/us/test03.py_docs.md",
+      "keywords": "absbox/tests/benchmark/us/test03.py_kw.md"
+    },
+    "absbox/tests/benchmark/us/scenario/empty.json": {
+      "type": "json",
+      "size": 383,
+      "docs": "absbox/tests/benchmark/us/scenario/empty.json_docs.md",
+      "keywords": "absbox/tests/benchmark/us/scenario/empty.json_kw.md"
+    },
+    "absbox/tests/benchmark/us/scenario/rates.json": {
+      "type": "json",
+      "size": 306,
+      "docs": "absbox/tests/benchmark/us/scenario/rates.json_docs.md",
+      "keywords": "absbox/tests/benchmark/us/scenario/rates.json_kw.md"
+    },
+    "absbox/tests/benchmark/us/scenario/bmwRevolving.json": {
+      "type": "json",
+      "size": 2049,
+      "docs": "absbox/tests/benchmark/us/scenario/bmwRevolving.json_docs.md",
+      "keywords": "absbox/tests/benchmark/us/scenario/bmwRevolving.json_kw.md"
+    },
+    "absbox/tests/benchmark/china/test19.py": {
+      "type": "python",
+      "size": 2279,
+      "docs": "absbox/tests/benchmark/china/test19.py_docs.md",
+      "keywords": "absbox/tests/benchmark/china/test19.py_kw.md"
+    },
+    "absbox/tests/benchmark/china/test10.py": {
+      "type": "python",
+      "size": 1824,
+      "docs": "absbox/tests/benchmark/china/test10.py_docs.md",
+      "keywords": "absbox/tests/benchmark/china/test10.py_kw.md"
+    },
+    "absbox/tests/benchmark/china/test05.py": {
+      "type": "python",
+      "size": 3707,
+      "docs": "absbox/tests/benchmark/china/test05.py_docs.md",
+      "keywords": "absbox/tests/benchmark/china/test05.py_kw.md"
+    },
+    "absbox/tests/benchmark/china/test11.py": {
+      "type": "python",
+      "size": 2284,
+      "docs": "absbox/tests/benchmark/china/test11.py_docs.md",
+      "keywords": "absbox/tests/benchmark/china/test11.py_kw.md"
+    },
+    "absbox/tests/benchmark/china/test24.py": {
+      "type": "python",
+      "size": 11435,
+      "docs": "absbox/tests/benchmark/china/test24.py_docs.md",
+      "keywords": "absbox/tests/benchmark/china/test24.py_kw.md"
+    },
+    "absbox/tests/benchmark/china/test16.py": {
+      "type": "python",
+      "size": 2042,
+      "docs": "absbox/tests/benchmark/china/test16.py_docs.md",
+      "keywords": "absbox/tests/benchmark/china/test16.py_kw.md"
+    },
+    "absbox/tests/benchmark/china/test09.py": {
+      "type": "python",
+      "size": 1876,
+      "docs": "absbox/tests/benchmark/china/test09.py_docs.md",
+      "keywords": "absbox/tests/benchmark/china/test09.py_kw.md"
+    },
+    "absbox/tests/benchmark/china/test08.py": {
+      "type": "python",
+      "size": 7640,
+      "docs": "absbox/tests/benchmark/china/test08.py_docs.md",
+      "keywords": "absbox/tests/benchmark/china/test08.py_kw.md"
+    },
+    "absbox/tests/benchmark/china/test25.py": {
+      "type": "python",
+      "size": 11928,
+      "docs": "absbox/tests/benchmark/china/test25.py_docs.md",
+      "keywords": "absbox/tests/benchmark/china/test25.py_kw.md"
+    },
+    "absbox/tests/benchmark/china/test14.py": {
+      "type": "python",
+      "size": 2739,
+      "docs": "absbox/tests/benchmark/china/test14.py_docs.md",
+      "keywords": "absbox/tests/benchmark/china/test14.py_kw.md"
+    },
+    "absbox/tests/benchmark/china/test01.py": {
+      "type": "python",
+      "size": 1684,
+      "docs": "absbox/tests/benchmark/china/test01.py_docs.md",
+      "keywords": "absbox/tests/benchmark/china/test01.py_kw.md"
+    },
+    "absbox/tests/benchmark/china/test20.py": {
+      "type": "python",
+      "size": 1680,
+      "docs": "absbox/tests/benchmark/china/test20.py_docs.md",
+      "keywords": "absbox/tests/benchmark/china/test20.py_kw.md"
+    },
+    "absbox/tests/benchmark/china/test21.py": {
+      "type": "python",
+      "size": 2491,
+      "docs": "absbox/tests/benchmark/china/test21.py_docs.md",
+      "keywords": "absbox/tests/benchmark/china/test21.py_kw.md"
+    },
+    "absbox/tests/benchmark/china/test12.py": {
+      "type": "python",
+      "size": 30500,
+      "docs": "absbox/tests/benchmark/china/test12.py_docs.md",
+      "keywords": "absbox/tests/benchmark/china/test12.py_kw.md"
+    },
+    "absbox/tests/benchmark/china/test02.py": {
+      "type": "python",
+      "size": 1778,
+      "docs": "absbox/tests/benchmark/china/test02.py_docs.md",
+      "keywords": "absbox/tests/benchmark/china/test02.py_kw.md"
+    },
+    "absbox/tests/benchmark/china/test15.py": {
+      "type": "python",
+      "size": 7152,
+      "docs": "absbox/tests/benchmark/china/test15.py_docs.md",
+      "keywords": "absbox/tests/benchmark/china/test15.py_kw.md"
+    },
+    "absbox/tests/benchmark/china/test04.py": {
+      "type": "python",
+      "size": 4370,
+      "docs": "absbox/tests/benchmark/china/test04.py_docs.md",
+      "keywords": "absbox/tests/benchmark/china/test04.py_kw.md"
+    },
+    "absbox/tests/benchmark/china/test07.py": {
+      "type": "python",
+      "size": 5301,
+      "docs": "absbox/tests/benchmark/china/test07.py_docs.md",
+      "keywords": "absbox/tests/benchmark/china/test07.py_kw.md"
+    },
+    "absbox/tests/benchmark/china/test17.py": {
+      "type": "python",
+      "size": 1715,
+      "docs": "absbox/tests/benchmark/china/test17.py_docs.md",
+      "keywords": "absbox/tests/benchmark/china/test17.py_kw.md"
+    },
+    "absbox/tests/benchmark/china/test06.py": {
+      "type": "python",
+      "size": 3927,
+      "docs": "absbox/tests/benchmark/china/test06.py_docs.md",
+      "keywords": "absbox/tests/benchmark/china/test06.py_kw.md"
+    },
+    "absbox/tests/benchmark/china/test18.py": {
+      "type": "python",
+      "size": 2340,
+      "docs": "absbox/tests/benchmark/china/test18.py_docs.md",
+      "keywords": "absbox/tests/benchmark/china/test18.py_kw.md"
+    },
+    "absbox/tests/benchmark/china/test23.py": {
+      "type": "python",
+      "size": 16848,
+      "docs": "absbox/tests/benchmark/china/test23.py_docs.md",
+      "keywords": "absbox/tests/benchmark/china/test23.py_kw.md"
+    },
+    "absbox/tests/benchmark/china/test03.py": {
+      "type": "python",
+      "size": 2268,
+      "docs": "absbox/tests/benchmark/china/test03.py_docs.md",
+      "keywords": "absbox/tests/benchmark/china/test03.py_kw.md"
+    },
+    "absbox/tests/benchmark/china/test13.py": {
+      "type": "python",
+      "size": 2312,
+      "docs": "absbox/tests/benchmark/china/test13.py_docs.md",
+      "keywords": "absbox/tests/benchmark/china/test13.py_kw.md"
+    },
+    "absbox/tests/benchmark/china/out/test02.json": {
+      "type": "json",
+      "size": 5453,
+      "docs": "absbox/tests/benchmark/china/out/test02.json_docs.md",
+      "keywords": "absbox/tests/benchmark/china/out/test02.json_kw.md"
+    },
+    "absbox/tests/benchmark/china/out/test07.json": {
+      "type": "json",
+      "size": 0,
+      "docs": "absbox/tests/benchmark/china/out/test07.json_docs.md",
+      "keywords": "absbox/tests/benchmark/china/out/test07.json_kw.md"
+    },
+    "absbox/tests/benchmark/china/out/test06.json": {
+      "type": "json",
+      "size": 11964,
+      "docs": "absbox/tests/benchmark/china/out/test06.json_docs.md",
+      "keywords": "absbox/tests/benchmark/china/out/test06.json_kw.md"
+    },
+    "absbox/tests/benchmark/china/out/test05.json": {
+      "type": "json",
+      "size": 11001,
+      "docs": "absbox/tests/benchmark/china/out/test05.json_docs.md",
+      "keywords": "absbox/tests/benchmark/china/out/test05.json_kw.md"
+    },
+    "absbox/tests/benchmark/china/out/test04.json": {
+      "type": "json",
+      "size": 10785,
+      "docs": "absbox/tests/benchmark/china/out/test04.json_docs.md",
+      "keywords": "absbox/tests/benchmark/china/out/test04.json_kw.md"
+    },
+    "absbox/tests/benchmark/china/out/test03.json": {
+      "type": "json",
+      "size": 6396,
+      "docs": "absbox/tests/benchmark/china/out/test03.json_docs.md",
+      "keywords": "absbox/tests/benchmark/china/out/test03.json_kw.md"
+    },
+    "absbox/tests/benchmark/china/out/test01.json": {
+      "type": "json",
+      "size": 5597,
+      "docs": "absbox/tests/benchmark/china/out/test01.json_docs.md",
+      "keywords": "absbox/tests/benchmark/china/out/test01.json_kw.md"
+    },
+    "absbox/tests/benchmark/china/scenario/loan_empty.json": {
+      "type": "json",
+      "size": 273,
+      "docs": "absbox/tests/benchmark/china/scenario/loan_empty.json_docs.md",
+      "keywords": "absbox/tests/benchmark/china/scenario/loan_empty.json_kw.md"
+    },
+    "absbox/tests/benchmark/china/scenario/mortgage_empty.json": {
+      "type": "json",
+      "size": 383,
+      "docs": "absbox/tests/benchmark/china/scenario/mortgage_empty.json_docs.md",
+      "keywords": "absbox/tests/benchmark/china/scenario/mortgage_empty.json_kw.md"
+    },
+    "absbox/tests/benchmark/china/scenario/rates.json": {
+      "type": "json",
+      "size": 302,
+      "docs": "absbox/tests/benchmark/china/scenario/rates.json_docs.md",
+      "keywords": "absbox/tests/benchmark/china/scenario/rates.json_kw.md"
+    },
+    "absbox/tests/benchmark/china/scenario/bmwRevolving.json": {
+      "type": "json",
+      "size": 1868,
+      "docs": "absbox/tests/benchmark/china/scenario/bmwRevolving.json_docs.md",
+      "keywords": "absbox/tests/benchmark/china/scenario/bmwRevolving.json_kw.md"
+    },
+    "absbox/tests/benchmark/china/scenario/defaults01.json": {
+      "type": "json",
+      "size": 76,
+      "docs": "absbox/tests/benchmark/china/scenario/defaults01.json_docs.md",
+      "keywords": "absbox/tests/benchmark/china/scenario/defaults01.json_kw.md"
+    },
+    "absbox/tests/benchmark/china/resp/test02.out.json": {
+      "type": "json",
+      "size": 79611,
+      "docs": "absbox/tests/benchmark/china/resp/test02.out.json_docs.md",
+      "keywords": "absbox/tests/benchmark/china/resp/test02.out.json_kw.md"
+    },
+    "absbox/tests/benchmark/china/resp/test01.out.json": {
+      "type": "json",
+      "size": 111696,
+      "docs": "absbox/tests/benchmark/china/resp/test01.out.json_docs.md",
+      "keywords": "absbox/tests/benchmark/china/resp/test01.out.json_kw.md"
+    },
+    "absbox/tests/benchmark/china/resp/test05.out.json": {
+      "type": "json",
+      "size": 1150091,
+      "docs": "absbox/tests/benchmark/china/resp/test05.out.json_docs.md",
+      "keywords": "absbox/tests/benchmark/china/resp/test05.out.json_kw.md"
+    },
+    "absbox/tests/benchmark/china/resp/test04.out.json": {
+      "type": "json",
+      "size": 906836,
+      "docs": "absbox/tests/benchmark/china/resp/test04.out.json_docs.md",
+      "keywords": "absbox/tests/benchmark/china/resp/test04.out.json_kw.md"
+    },
+    "absbox/tests/benchmark/china/resp/test06.out.json": {
+      "type": "json",
+      "size": 590401,
+      "docs": "absbox/tests/benchmark/china/resp/test06.out.json_docs.md",
+      "keywords": "absbox/tests/benchmark/china/resp/test06.out.json_kw.md"
+    },
+    "absbox/tests/benchmark/china/resp/test03.out.json": {
+      "type": "json",
+      "size": 65425,
+      "docs": "absbox/tests/benchmark/china/resp/test03.out.json_docs.md",
+      "keywords": "absbox/tests/benchmark/china/resp/test03.out.json_kw.md"
+    },
+    "absbox/report_parser/china.py": {
+      "type": "python",
+      "size": 722,
+      "docs": "absbox/report_parser/china.py_docs.md",
+      "keywords": "absbox/report_parser/china.py_kw.md"
+    },
+    "absbox/report_parser/__init__.py": {
+      "type": "python",
+      "size": 0,
+      "docs": "absbox/report_parser/__init__.py_docs.md",
+      "keywords": "absbox/report_parser/__init__.py_kw.md"
+    },
+    "absbox/examples/triggerCase.py": {
+      "type": "python",
+      "size": 7338,
+      "docs": "absbox/examples/triggerCase.py_docs.md",
+      "keywords": "absbox/examples/triggerCase.py_kw.md"
+    },
+    "absbox/examples/mixAssetType.py": {
+      "type": "python",
+      "size": 3081,
+      "docs": "absbox/examples/mixAssetType.py_docs.md",
+      "keywords": "absbox/examples/mixAssetType.py_kw.md"
+    },
+    "absbox/examples/__init__.py": {
+      "type": "python",
+      "size": 191,
+      "docs": "absbox/examples/__init__.py_docs.md",
+      "keywords": "absbox/examples/__init__.py_kw.md"
+    },
+    "absbox/examples/baseCase.py": {
+      "type": "python",
+      "size": 8010,
+      "docs": "absbox/examples/baseCase.py_docs.md",
+      "keywords": "absbox/examples/baseCase.py_kw.md"
+    },
+    "absbox/local/china.py": {
+      "type": "python",
+      "size": 6975,
+      "docs": "absbox/local/china.py_docs.md",
+      "keywords": "absbox/local/china.py_kw.md"
+    },
+    "absbox/local/__init__.py": {
+      "type": "python",
+      "size": 0,
+      "docs": "absbox/local/__init__.py_docs.md",
+      "keywords": "absbox/local/__init__.py_kw.md"
+    },
+    "absbox/local/interface.py": {
+      "type": "python",
+      "size": 1739,
+      "docs": "absbox/local/interface.py_docs.md",
+      "keywords": "absbox/local/interface.py_kw.md"
+    },
+    "absbox/local/plot.py": {
+      "type": "python",
+      "size": 6227,
+      "docs": "absbox/local/plot.py_docs.md",
+      "keywords": "absbox/local/plot.py_kw.md"
+    },
+    "absbox/local/chart.py": {
+      "type": "python",
+      "size": 8475,
+      "docs": "absbox/local/chart.py_docs.md",
+      "keywords": "absbox/local/chart.py_kw.md"
+    },
+    "absbox/local/analytics.py": {
+      "type": "python",
+      "size": 1767,
+      "docs": "absbox/local/analytics.py_docs.md",
+      "keywords": "absbox/local/analytics.py_kw.md"
+    },
+    "absbox/local/base.py": {
+      "type": "python",
+      "size": 9913,
+      "docs": "absbox/local/base.py_docs.md",
+      "keywords": "absbox/local/base.py_kw.md"
+    },
+    "absbox/local/cmp.py": {
+      "type": "python",
+      "size": 3246,
+      "docs": "absbox/local/cmp.py_docs.md",
+      "keywords": "absbox/local/cmp.py_kw.md"
+    },
+    "absbox/local/component.py": {
+      "type": "python",
+      "size": 135552,
+      "docs": "absbox/local/component.py_docs.md",
+      "keywords": "absbox/local/component.py_kw.md"
+    },
+    "absbox/local/generic.py": {
+      "type": "python",
+      "size": 7678,
+      "docs": "absbox/local/generic.py_docs.md",
+      "keywords": "absbox/local/generic.py_kw.md"
+    },
+    "absbox/local/util.py": {
+      "type": "python",
+      "size": 15547,
+      "docs": "absbox/local/util.py_docs.md",
+      "keywords": "absbox/local/util.py_kw.md"
+    },
+    "absbox/local/cf.py": {
+      "type": "python",
+      "size": 7846,
+      "docs": "absbox/local/cf.py_docs.md",
+      "keywords": "absbox/local/cf.py_kw.md"
+    }
+  },
+  "checksums": {
+    "pyproject.toml_kw.md": "25fba34bfc0d78f1577de096121e76d55dc1b99500f30eac1db016ff69c17f76",
+    "docs_generator.py_docs.md": "aa0e0a7d218f5f6cc012af7a1daa34752a86c0ec96e0ac9ab7f769d658fe7a0c",
+    "justfile_kw.md": "6a55ea9a2299de084773d7df1852887edbf53b6c659e05ae325dc21a2849efa5",
+    "LICENSE_docs.md": "7c1ce593e13f8d67e08df44cd9dcc8964bec7dcf6540068ea7129e849d5dba6f",
+    "README.md_kw.md": "2abd4734f0e3830f44eb2e520d3989da522c847c4e92dbeca1568275311fb34c",
+    "keywords.md": "c159db09efc3826a5c4289626e4f1d50d582e7f904200e32bd3a0019759a871d",
+    "shell.nix_kw.md": "54dbf845ec850df2b0f966a8e4330283a7af9acb8e4f6c83fc9fe6c809b82a2b",
+    "LICENSE_kw.md": "42a4d3a50fa5907d3816655fb622f7546f45a95bd7071dc13cc6ae667aae9637",
+    "CHANGELOG.md_docs.md": "6f526244da1ce5dc2ce530bf8d8a23b9e18964bc8f1eebf7dbda006f3e07d17e",
+    "docs_generator.py_kw.md": "98d226b10bb741b6d354771ef54787e6d2b6cdc3c726fa5376308088489c28b4",
+    "doc.md": "c2d3b5670b4f3875e1dc3ec3f90801ff92cd6b095063ac1eca65c67bf0daf853",
+    "pyproject.toml_docs.md": "2d8f8ae9e04bcb0cd67b411e6cddcd756fb07a0bd487f0a3b326f56d8faee930",
+    "CHANGELOG.rst_docs.md": "a14d5bdf9c779ea246349e5909d0649a2d338a3f2c2dc63fcaef42c0097793e7",
+    "CHANGELOG.md_kw.md": "0aa28d0dc75d69919212d8ab63473dd0d24b07d4329a19b62e9cfd4d97469b18",
+    "justfile_docs.md": "8dee6b55aa665b0ecdee38479c60278c530705549aefa049ae27db0dc017b504",
+    "index.md": "2f04007c76ed4de355430749cc769cf5f17120dc41e1feb2993ec094c112f5a6",
+    "README.md_docs.md": "800d2a4685f4aa91bf986a3b2397e1a086e7d7c138edd6a01d1eab0b55c63be7",
+    "requirements.txt_kw.md": "b91acb4c15b3e9fb48ece977a70ff6733bac6969a2767e57f2a65588cb8a9f14",
+    "verification_report.md": "262f54649b94afb3e55502a309362adc93f52ccb745290310401db2fc19aa6eb",
+    "comprehensive_book.md": "f2a8b28afd2d8e46e5eecf4c1a296d2db653b93ff0510d8066c246a7063e9ec2",
+    "setup.cfg_kw.md": "4999ab2602511f6f6f62aa07b23ea7222fc2ac02ae676f52d0bee1c5e11abf02",
+    "CHANGELOG.rst_kw.md": "372f527a66b6668c58a0ee8d2d33ae8b723739a5ba7f05f6892364aacfe42c85",
+    "shell.nix_docs.md": "bf6cdcb8bd18ad596c72b31063895ba6a26ef07f3268b45965cae6d43ee4f9f5",
+    "requirements.txt_docs.md": "846e265c1d56c3688e381da3e534a0aa473b80ac685817e5722d7f12f68eb690",
+    "sub.md": "9ae454990ff4ba935459f93b34d03a8af16d7a2c92febb4243dcb3887ede868d",
+    "setup.cfg_docs.md": "875dfef3db718faa49beab589f3a49cbde201f9313e368b3231fe9b61e6bdcf8",
+    "absbox/report.py_kw.md": "940d0835ac84b9d24fcc366c155824bf4719a39efc68da823064fb276ebfc805",
+    "absbox/__init__.py_docs.md": "2305bd0fd6d50804cf1840be5f1c375bb1add18c463cb01d6eea1d204f494f80",
+    "absbox/library.py_docs.md": "9c268f9b70c7fdfc76647d7741a6feeba710f8605da8ddf7212a4eef1f80fc11",
+    "absbox/library.py_kw.md": "0aed7d28d919422cbace81f19e99bc0c7574ecdc337efd15704347ee9402ca81",
+    "absbox/validation.py_kw.md": "1da6a34793d81b056422a9a4ae42d54f60a5b3bf3c5350b45f033cc0aff73fa2",
+    "absbox/rootFinder.py_kw.md": "884c11383ccfcf857a793a2b99f2d745e943e5873160ca732adb4e27da87989b",
+    "absbox/client test.ipynb_docs.md": "3ea823af853239ac3fc46b9a9db86653582616e7bc5870cc8a74f5ede68dd955",
+    "absbox/doc.md": "6f6344ed37bd074b3773be935e63b35bc31edd3feb148c2a8236b8f02079b313",
+    "absbox/report.py_docs.md": "de24f7dc747942310fe819f571743bbb16a445b88a0398ad51ea771f20550b0b",
+    "absbox/exception.py_docs.md": "af51773cc5fe00d92630c4213278735c215ff63d90a65726fedff1db94fb6120",
+    "absbox/deal.py_docs.md": "c8daea0f24502343c5aa311f764a5d0927f9740ea3a2b5cb8609d9a79db72f24",
+    "absbox/client.py_kw.md": "a260576d8f14d32d4fb1f0336ad3f44eb9e1fdf65e79076a791e533ade9a6ccb",
+    "absbox/index.md": "851851fc7211a33665dc820b0b50de32e27b72e8c27753e9fe480c5dc2274878",
+    "absbox/validation.py_docs.md": "57d0e0af87062afdf58a20a91277a169278ba11f0f5a41ccfd333c06818e10fd",
+    "absbox/deal.py_kw.md": "6644c5b451a9610b55515fcfe8f84188518deca5e635ea8689d5e9e7f4074d50",
+    "absbox/__init__.py_kw.md": "64affc3d02cb397cb58b72a3d02492f069696e783d508b6bc8fede52052fcd64",
+    "absbox/exception.py_kw.md": "5b7e65b6cdc1d997281cd2875bcd3153d701f5e1f9b2f8ff0f04c43b7deac759",
+    "absbox/client.py_docs.md": "5d9ef20e773ef88bb1eadd1d177e733f9251e77fccb3a6cbe307f459ac61348c",
+    "absbox/rootFinder.py_docs.md": "efeef2a32c45786d39a99f909561bb26ae4d85df76108f3113caef7ae4894c60",
+    "absbox/client test.ipynb_kw.md": "1b35efa7827d4362b18b03ff98983fa794134906a418bc12708382e1e3d25804",
+    "absbox/sub.md": "c55a305bc461a25907c936ef6f79a4b55e7a625585431227a15103d3773f709e",
+    "absbox/tests/__init__.py_docs.md": "8c2abc1d977922ece08641c9f6d2e9b3779504a3abec6a57ac036ca814edb238",
+    "absbox/tests/releaseChecker.py_kw.md": "d8fd0e1376bc76ca2802d6cb93695fe1d91d4f29d596509b591b8f279a4ded3f",
+    "absbox/tests/clean_benchmark.sh_docs.md": "c8a9220f220db0a4b817c233d83c6c1eba0a06f74f5c488eb98bb8a5e5496506",
+    "absbox/tests/clean_benchmark.sh_kw.md": "7ec5bb4ee389bcda6cf79d7308e5ea1fa7c3caf65abb14816895e86ef5fd41a3",
+    "absbox/tests/test_regression.py_kw.md": "ed474704c8efaee954dfe1dc61aca4a7a106eed4cfd321e7e145884c15bac274",
+    "absbox/tests/doc.md": "6deabd811ca8fe88a2c31358906e186851fa0d4f7eff846c10a444738ad8d011",
+    "absbox/tests/test_case.txt_kw.md": "673e98d1ec402fab6e0b41adcfd4eef1ee8e0efefebfbaeafb059ed6f66b0b0f",
+    "absbox/tests/releaseChecker.py_docs.md": "caecdf7e1fb47f6a568598217cdd038e7010724c4f5481b4d7762ceb9e71e0c5",
+    "absbox/tests/index.md": "df36f5bcdce80bdaa0d6aeb03a105f7beb1437ee3959afc2cef800fb31696ca1",
+    "absbox/tests/test_case.txt_docs.md": "f6931500548e179f54d396a0db7fe7e02f42dc641c0f6abb2c4715ba97d1c053",
+    "absbox/tests/__init__.py_kw.md": "f900a7492099e8e45350258381354e1f5994d7d23239227d9c99b6c51f969159",
+    "absbox/tests/config.json_kw.md": "7060438e2f7b14feae55228979093c33b056eed5c3044030becda23a98567610",
+    "absbox/tests/test_nb_regression.py_docs.md": "d7fd7d726b20dc0b238be341ea08656261e235f2ffe76bbc181063dd77f207ff",
+    "absbox/tests/test_nb_regression.py_kw.md": "8f8444c5cb68ed21bc50754499c18ea301f247c9dc9efdc08b589095a7109b30",
+    "absbox/tests/config.json_docs.md": "7f8a4d1d4fc4f472e33a0d4d1edfacf0cef03aebafe6878d69caba3828815652",
+    "absbox/tests/test_regression.py_docs.md": "d793730af949ee7199cb9049c6dd61f404788b3bd98a9b8a5312a0098ffb3517",
+    "absbox/tests/sub.md": "31512405e0e732c633018053a5314e98cbae89c753a974d0e4607afeab41d0e8",
+    "absbox/tests/regression/__init__.py_docs.md": "44547fa1db06b3458c598c589fb80292df8981cebe69ed4e3a3d2d4b9fc0a3ea",
+    "absbox/tests/regression/test_main.py_docs.md": "badb0dd1cc1c0d0b6de8734b377258279de83cb44e89db80a2715ff4cef0468c",
+    "absbox/tests/regression/doc.md": "43c3c80bfed38a38d86c8e3f1f51a6a48687e5e3c862cb0ccf90762794a6d253",
+    "absbox/tests/regression/assets.py_docs.md": "637ce58b75b18225aac9b18098d654c112f85257bf7f4009d2694872f59f4ea9",
+    "absbox/tests/regression/assets.py_kw.md": "b739a022d4167e50761fb3d177bdba62030afe0e60b495193ee379cd3608070f",
+    "absbox/tests/regression/index.md": "6b2d2e4144fcb1c4af7cd7fd03e1967cb6121712600e7f841aa6f018d93ba9ee",
+    "absbox/tests/regression/pool.py_docs.md": "cb274482df6dab1193ef9dc04ba2040783ef19cd47719b73559de79e17a7e24a",
+    "absbox/tests/regression/__init__.py_kw.md": "f900a7492099e8e45350258381354e1f5994d7d23239227d9c99b6c51f969159",
+    "absbox/tests/regression/deals.py_kw.md": "c3617694493075bb4a9a0e5bedc6d9f8e420246abdde7c46b0ee182f9ea4b430",
+    "absbox/tests/regression/test_main.py_kw.md": "548c41db498522d98d76c2a0cd6ddc86e3df28c264769a3f36b221c6f09ca7fb",
+    "absbox/tests/regression/deals.py_docs.md": "2ef2e2ccdc5a4355b04b1a014ee1354f17f52fdb7a6445bdd7377a06e823807c",
+    "absbox/tests/regression/sub.md": "462c4bf61893c163d2fdffe55e5aa8dbe55374701a6e12343bd3783b36900149",
+    "absbox/tests/regression/pool.py_kw.md": "ef19cb32c40b6a9bf85f2b91d0928639a4f2e83b976eee059eb98fd2a977ed79",
+    "absbox/tests/benchmark/__init__.py_docs.md": "c48213ef34af3c2ff4444be46af902334f5caa0923a882c4e50a0a26b5e882e7",
+    "absbox/tests/benchmark/doc.md": "0767900708ee3be1033b97d67909ef1209fde98d337ffd257d6ac22435a3f1be",
+    "absbox/tests/benchmark/index.md": "5e57791186f3e68e9a889e9c8156b6bd2a4c58d254b3fea0ec4ad7b69f50f244",
+    "absbox/tests/benchmark/__init__.py_kw.md": "f900a7492099e8e45350258381354e1f5994d7d23239227d9c99b6c51f969159",
+    "absbox/tests/benchmark/sub.md": "d896ea42a370f4148e561b6542d14fa98f4880e10fad59397add6e856699e748",
+    "absbox/tests/benchmark/us/arm_sample.py_docs.md": "568363252c14432b7baba90669fbdda20e5d12ddefe41086934aa3169e2356b3",
+    "absbox/tests/benchmark/us/stepup_sample.py_docs.md": "ab36b4d13103bbac70ffd1eba7d8d2adb177ab5d5b1b57ffe5ef35e871736f00",
+    "absbox/tests/benchmark/us/arm_sample.py_kw.md": "4d52efe4967330c94a221c5b4d5265c55925ee203009692a442a80c284dbd12a",
+    "absbox/tests/benchmark/us/test02.py_docs.md": "d05c0e291f661a9928a480dfdbc5b4fb418c9adb246e1ce64dd15d1cc722727d",
+    "absbox/tests/benchmark/us/test02.py_kw.md": "4ee053d6c4dce898aebb23a2c4c61226df85124c28462c77fcf4edc7b6651599",
+    "absbox/tests/benchmark/us/test04.py_docs.md": "72f75b746db2462dc79e89ca461a4a271a6f934fb1b5d6b608cd2cd59a3e6d54",
+    "absbox/tests/benchmark/us/test06.py_docs.md": "af0a6960852365444751973c37e3e56023d2575cdb8f1da298c40426dbad2a9b",
+    "absbox/tests/benchmark/us/test05.py_docs.md": "613510a27862c6594877e2531d226e06bb1aeaf626b215e4bf191410c4164709",
+    "absbox/tests/benchmark/us/test05.py_kw.md": "269314504c1411fdd62b775dbdc5a0f6a1bc5335427f68e395e1fa175f76fe8f",
+    "absbox/tests/benchmark/us/float_bond.py_docs.md": "6f73e3c53f020e27e098aef0539c5fdb316bece45ab23f4fa5191bc7dcc91ef8",
+    "absbox/tests/benchmark/us/doc.md": "52e690dda619d831f27ccb2c4c9e5cf854c64ec3cecc1bfbde8c2f7fcf9cf522",
+    "absbox/tests/benchmark/us/test03.py_kw.md": "c22d7cf3d401e95b5aa53339a6ad69cb0d75866b5d120d12943c59c1dca65ace",
+    "absbox/tests/benchmark/us/test03.py_docs.md": "76f9d951b915e7ea08fd1bc8acfc8ae793c6f56a90113a1dd28a35811fe62482",
+    "absbox/tests/benchmark/us/float_bond.py_kw.md": "7bad67818af019e192f831e2a1738fc64203b30bec8dd846d3b2eae9761b7e85",
+    "absbox/tests/benchmark/us/test06.py_kw.md": "39e8b4888731645261bc2051cbd9174eb64c376c2ee64b68e9acba25993ff764",
+    "absbox/tests/benchmark/us/index.md": "ba84cbf2ed25c184e0a28d4b4ca41ce36e175185197912642f864d2994f39919",
+    "absbox/tests/benchmark/us/test07.py_kw.md": "1c4bc1eb70ac7b292d06fe2eaf7563b38295703cd92dbf9b515da04f2ebab854",
+    "absbox/tests/benchmark/us/stepup_sample.py_kw.md": "ab7653c3fa7d519790b5bae87d74949ff0680a0e3934a7e394e9eddeb9454db7",
+    "absbox/tests/benchmark/us/test01.py_docs.md": "09a7503ffe071d38f01e2b52af80a5c498bd967651e6d8c90690880ec6811a5b",
+    "absbox/tests/benchmark/us/test07.py_docs.md": "226328ef73f1df69d88758ffc74af92ed749d5aa6877761c1b207fe4275b3743",
+    "absbox/tests/benchmark/us/test08.py_docs.md": "fb6050f10c4ea762f7696efe938c94de49aa81b0b413e86a671e9f41efad1bd2",
+    "absbox/tests/benchmark/us/test04.py_kw.md": "bc26b4318faac1eabdaadc7b59cce124b38bef2acd120839d9453eaa5ac75fa6",
+    "absbox/tests/benchmark/us/test08.py_kw.md": "5992afddef381066c0b7744b58c596b1fa70427f80f1c2cb2108f32061021c1f",
+    "absbox/tests/benchmark/us/sub.md": "dfceaa89b639a35aa237e7c48217f7e43cc1db6bc5532d9212918d778f4d7730",
+    "absbox/tests/benchmark/us/test01.py_kw.md": "c4854be03d37be6be9db208922955234b37488ecad3627b8a02d2660ff7e073e",
+    "absbox/tests/benchmark/us/scenario/bmwRevolving.json_docs.md": "277590c054cdbd230837e5362eea6351fb1b4ee544c0f43bfc9f2fb8e9d2f588",
+    "absbox/tests/benchmark/us/scenario/empty.json_kw.md": "a9c8edf16e03c9ad5ef4bf61b5a364b85075599b371e20195d687c4d23b208b7",
+    "absbox/tests/benchmark/us/scenario/bmwRevolving.json_kw.md": "6ecf3b099bc2eebcd518888beb2bb83308bbc8e36b57a946b6fee84efdd4ca29",
+    "absbox/tests/benchmark/us/scenario/doc.md": "83e90e0a8d0fed41a05b022878696ce3f1e7880fb69487bae0c5cc8c0c14585c",
+    "absbox/tests/benchmark/us/scenario/empty.json_docs.md": "9b73440f3659eb7712b6eae6c1c9a1c5474fe0a328c594d4abb711d8454cf864",
+    "absbox/tests/benchmark/us/scenario/index.md": "64a9e97bf60ea382836ad4b0818de7cf20bacbfa2f7ed0937544f2ee0ebb3bc0",
+    "absbox/tests/benchmark/us/scenario/rates.json_kw.md": "24b4abf949b7cf45ffad3ba9476300f7797294b3a52618f91f769011376f0d2a",
+    "absbox/tests/benchmark/us/scenario/rates.json_docs.md": "6c5b7870173bb64056e9e1510b2ca25fc5609ac0eb3feb2be42c829247931a1e",
+    "absbox/tests/benchmark/us/scenario/sub.md": "6f1923a1b91ba7c0bbfd297d9b140769da1ba821d9d3dbe943de9baacf64f21f",
+    "absbox/tests/benchmark/china/test21.py_kw.md": "39a46a9f2116165effe6ab6c47164249ac2a1d5313f140442027cabdc18af092",
+    "absbox/tests/benchmark/china/test18.py_kw.md": "7a32271610ac521ca55e7ee6d76c7208792895b593f358493d27546a05860d48",
+    "absbox/tests/benchmark/china/test19.py_kw.md": "63fc156e1eb844b6292ed250d962334b76288617e1c9042a143b5f4aa8634139",
+    "absbox/tests/benchmark/china/test23.py_kw.md": "26dce57898b125c22276189e614c9b5a56f2906447c4f74260909d73c123c595",
+    "absbox/tests/benchmark/china/test11.py_kw.md": "432c09d41495cfd3b4d23c22087346cbf02a4d4a736e7c96b1f39ad02a2b408a",
+    "absbox/tests/benchmark/china/test21.py_docs.md": "e463365ba949b20b64ee09c9881e0e1765d5dcc588f3f9c4ea4ac750f7b323c3",
+    "absbox/tests/benchmark/china/test02.py_docs.md": "47cd8d63d73293894409b04951f53e38604d82b3dfb7a07161ffd141b1f7af77",
+    "absbox/tests/benchmark/china/test02.py_kw.md": "d528a94d56777b3707abc6f6531569cf6f8646625abe64f58841aab7ea7ba290",
+    "absbox/tests/benchmark/china/test14.py_docs.md": "56482dbd692f5dc1d45dee2ad8ef7e3a2cd6f4c21afbaa1b7264c3d5ff449168",
+    "absbox/tests/benchmark/china/test04.py_docs.md": "39cea5c0df2298fe9af63b4a3f0f550f559f55c7507ecb77ed7b49f8a258c1d2",
+    "absbox/tests/benchmark/china/test17.py_kw.md": "67a72d50237f3310769b0b8d5784f6e4119710c7af62537d30170243a211f61d",
+    "absbox/tests/benchmark/china/test20.py_kw.md": "69d803c2cfaeab5f88b6f11462c4ef37f9e66fa4577f2bbd0d3458b29ced4b22",
+    "absbox/tests/benchmark/china/test09.py_kw.md": "1fcbdd8222ce6d89fb961b1a89f26beb9d30175c968e764c413e1ff4cb90fa5f",
+    "absbox/tests/benchmark/china/test12.py_docs.md": "e69aea69f2e0ce9e2df044752d964a186572bbcbb842831bf38912ff5db173e4",
+    "absbox/tests/benchmark/china/test15.py_kw.md": "a1a6e966bd086605259b05d3e882a8f0eb5060213bbb28603084d82d2086df24",
+    "absbox/tests/benchmark/china/test25.py_kw.md": "a2e1e1a6f91250199d0fac97a6123f0e9e4bdabe338efad0067c334f2c5a8ce3",
+    "absbox/tests/benchmark/china/test06.py_docs.md": "2caf3dafb4746c33ed619c6b3d33e5032ff0caf0492e506d4ab5d916e6b6a1dc",
+    "absbox/tests/benchmark/china/test14.py_kw.md": "9ed09a53c1e60ae08268f343b967067850ec6e8cd9ca25c2f2ebfd0229241aca",
+    "absbox/tests/benchmark/china/test05.py_docs.md": "71bac8615e5ac703297de4b37f67da1491e82cf2560f10a37403292fa55526d2",
+    "absbox/tests/benchmark/china/test05.py_kw.md": "0b4ee666a84f9f19a211e67100d90b2acd5710fb99b24982c61e875d1d1427b6",
+    "absbox/tests/benchmark/china/doc.md": "a4209b64d6e8c74cfe7bf18e8a8cbfc59cd4e6a69c4835fbc4709b3cb0c1c9f4",
+    "absbox/tests/benchmark/china/test03.py_kw.md": "cb8bfa29b5a04e2ba1dfab79b379ada7793badcde07a490ff0c21fc356d91f86",
+    "absbox/tests/benchmark/china/test12.py_kw.md": "c014dfafe38a261b956b1c2802abf2c5d3d4056bbf329a95b07984bb6de337be",
+    "absbox/tests/benchmark/china/test11.py_docs.md": "aab27d4da98519efea07f67bec4b857e36a920d42a6a93d480c3bfdd32ec20ea",
+    "absbox/tests/benchmark/china/test03.py_docs.md": "2648d06d58d6cc290d12a591d44715c280df105d82c236d01a2706c8c8cb81fc",
+    "absbox/tests/benchmark/china/test06.py_kw.md": "e39fd98ff6289502be66c16de5aafab33cef40352d6344f0b7baf27c8ffcc92c",
+    "absbox/tests/benchmark/china/test19.py_docs.md": "5d02b357e0f1c06427e2cf79626754a5af281a7dd39a7b8886856a99ad7fde05",
+    "absbox/tests/benchmark/china/index.md": "34077dff736fdfdd0d1e9901dd5c55586dd0c95ab450179b9ca3aa20a3c1032a",
+    "absbox/tests/benchmark/china/test24.py_kw.md": "9fc7afa2d443d5d0dc543b3997b4019106d2d2f83d09a66d0a56e23724383a2a",
+    "absbox/tests/benchmark/china/test07.py_kw.md": "2e5b10ec38c792f69059e44ae1946a5e029a32ad5970a47bff727d98b1a9b347",
+    "absbox/tests/benchmark/china/test13.py_kw.md": "6da21e240da73b54168fef2b32ece40d7e632abc91de41bf9727564fc95b0460",
+    "absbox/tests/benchmark/china/test20.py_docs.md": "4e0e9a3b0bf3c76e61fc7e06453806607cc26d0e7261ebd9716a8cc0e633b47d",
+    "absbox/tests/benchmark/china/test17.py_docs.md": "fe1c8dd4512bfe213c1eaa83135410ccb0f17ee1a027e782020bcfb3f20258f9",
+    "absbox/tests/benchmark/china/test16.py_kw.md": "4d45c771cd484033fbd83b11ae7a338c7583b2ab182f783c225079fa2532efaa",
+    "absbox/tests/benchmark/china/test24.py_docs.md": "b4e7dd465c8ef65ccb675182c82d6c34f284af79b6d19851c1f4828d0f3eb426",
+    "absbox/tests/benchmark/china/test01.py_docs.md": "4379ac6567072ba3116f2d9386641b3107505b435580b2a56133302e677e3970",
+    "absbox/tests/benchmark/china/test25.py_docs.md": "a6fd23c60f0946083645f717e54ba83b2556faa73a633916d42eacb46768683e",
+    "absbox/tests/benchmark/china/test23.py_docs.md": "72ef164487ad0edb946ecfb2d20da138c2961180ed873ef693423206960db90e",
+    "absbox/tests/benchmark/china/test18.py_docs.md": "16ad94cec76c1dfef7aaf449dfd9ed0dfa760b5c29ab7a7f0ef24c5fa072d598",
+    "absbox/tests/benchmark/china/test07.py_docs.md": "c024f9e04112bbfe4f98a57f6b07ea63b9bc6fd3daa16ea07d1a221649e64ef7",
+    "absbox/tests/benchmark/china/test08.py_docs.md": "d55f35ece81af13ef58be9ed9f0ea67dc32d1de354a641c820c5c2f95ac0bfc1",
+    "absbox/tests/benchmark/china/test10.py_kw.md": "f9dddbd419f7ef68b03015a38158e93439360f74d45b63b279b0b19765078ed6",
+    "absbox/tests/benchmark/china/test16.py_docs.md": "5417fa941c5bc447c430d66f55d67f08645a6766642a5bd631e0d2a2140db853",
+    "absbox/tests/benchmark/china/test10.py_docs.md": "5a69309fe9b4041b9ec1632e43d73ae92530155d8c68a65ad9b8d32cd35e4a78",
+    "absbox/tests/benchmark/china/test13.py_docs.md": "8c1c898c18471780d7e3b2eb8c08238451313e82b51b7754c44afebb165cc292",
+    "absbox/tests/benchmark/china/test04.py_kw.md": "43921faaa1a58255d133409c717fb4e2da5732ccbc913a83cc1cff16bc3467a4",
+    "absbox/tests/benchmark/china/test09.py_docs.md": "9b21b06b3a389c3aebb8499610b31c4676e545627a5cc26fdc5565ea5b309a03",
+    "absbox/tests/benchmark/china/test08.py_kw.md": "14e5444532ee783bf58de5e0d91cdebe1dd686022827d4995300518576562945",
+    "absbox/tests/benchmark/china/sub.md": "fd00b38587ad08afdfee384f97a60322b9e6710e1e92ff6dd59a7b4fd2598bc7",
+    "absbox/tests/benchmark/china/test15.py_docs.md": "3b11909b5a4a5876ede7d31ab4aa697dcab59da27b0f88f13093d6a629dd783f",
+    "absbox/tests/benchmark/china/test01.py_kw.md": "675452dd51a466eff737c211dcb7a10dc3a571782e95b428e4902044daada101",
+    "absbox/tests/benchmark/china/out/test02.json_docs.md": "c4a6eeda4b836edda6663d55063a29cea183f376d1b8bbc5c466082b9263977f",
+    "absbox/tests/benchmark/china/out/test07.json_kw.md": "879362e9930d3aaae1c03d27e16b730c65c12768e2d0ab32843b13fd472ebfe3",
+    "absbox/tests/benchmark/china/out/test03.json_docs.md": "ec692ad143bcb50d00480127d6e0791dc6f1307cdf20898321bcbf3217d0ba84",
+    "absbox/tests/benchmark/china/out/test07.json_docs.md": "fbb080f451a06b650afea77a675b744074927593afa577f603eb1ff5b2e7fce7",
+    "absbox/tests/benchmark/china/out/test04.json_docs.md": "1eaccda306a77bcb1ff00af4731b43796ccfa4498a06072aac66cc1fc6767c63",
+    "absbox/tests/benchmark/china/out/test03.json_kw.md": "6c5697a2c524c81e2390cd3f4ef9b353fc6ff6c52e33f5483fa29d6fa4e540fd",
+    "absbox/tests/benchmark/china/out/doc.md": "5f62c23852b036373f11a98141c15eec02cf108d11219faac58e571861efab0b",
+    "absbox/tests/benchmark/china/out/test01.json_kw.md": "aa97aa8316fc89090417d92786ec48bd9c71f05370d029649c48a3c6d50f0c31",
+    "absbox/tests/benchmark/china/out/test02.json_kw.md": "cb85d09b4b29db9e231973670b4b6a04a85f7a3fd0a1e784ee61c9253ea3f961",
+    "absbox/tests/benchmark/china/out/test05.json_kw.md": "392e9ed49c716f7f92c44e1cbff040a2ab38f5d19abba356fab18121436a6e52",
+    "absbox/tests/benchmark/china/out/test04.json_kw.md": "82f3c5f745475d3ef0879ea9ecda40aa6808e64662c469644f3ad9ab07c05018",
+    "absbox/tests/benchmark/china/out/test06.json_kw.md": "7354b68b205267d0ed5c33adc3d4edda5aa06fbd7ed7804253416168999033a2",
+    "absbox/tests/benchmark/china/out/index.md": "ea9133f91ba938182807682b61dca1eeca7c886bcb8429f4be86b23f4763e6c9",
+    "absbox/tests/benchmark/china/out/test01.json_docs.md": "8c165429672476d54e115a0c4c8be862ca631c12456c0253f6e9ecd3fb1643fd",
+    "absbox/tests/benchmark/china/out/test06.json_docs.md": "0a372b52a1c8897628372c2634392cfcf81b95764dcd8e5b5dc96e6609e5f0b0",
+    "absbox/tests/benchmark/china/out/test05.json_docs.md": "b922082f4ff2becb5b4bf8858db577c9dedc8469f60538c9585ac2dfb045b104",
+    "absbox/tests/benchmark/china/out/sub.md": "bcfafb0090667f84fa89cb8ec07fc38b4a92a9a8b05406169c4f1dc4b2312809",
+    "absbox/tests/benchmark/china/scenario/bmwRevolving.json_docs.md": "4c26f6eb37b43e72551ac29d847c8925ed921f7ac09a18e3a267a5d556cf2ce8",
+    "absbox/tests/benchmark/china/scenario/loan_empty.json_docs.md": "7b053f4172e439ab4801777a78c617dbba03a815df6c92e6e984de10613e5315",
+    "absbox/tests/benchmark/china/scenario/mortgage_empty.json_kw.md": "6e9ea5415bbacf4b77afcb693188307c8f305d4e26ea361ccc489ecbd7a3f703",
+    "absbox/tests/benchmark/china/scenario/defaults01.json_kw.md": "afa1e81a67dd26c8bb4e8c70b05f53a68430400f919fcd21e424dcb4be03ab46",
+    "absbox/tests/benchmark/china/scenario/bmwRevolving.json_kw.md": "45651c09fcfaf8b6c064619dbb2fd10a020b3cb4b778aa56177bfce15a6bcedd",
+    "absbox/tests/benchmark/china/scenario/defaults01.json_docs.md": "784ba3212d9ea905eb4448c10efe92b65b207c90406c505254200980de807034",
+    "absbox/tests/benchmark/china/scenario/doc.md": "e65cc54e43a2d8bd14de830763344b25f60234ac681616ffc9a164132feb3cc1",
+    "absbox/tests/benchmark/china/scenario/loan_empty.json_kw.md": "9a85337115347ab56b0710d4fe2312dc743e47de61252b1021618015f6b18cdf",
+    "absbox/tests/benchmark/china/scenario/index.md": "5674116c2df5a532403c90d8c6612f6bf415294b3492ce5e1bcf62f7753663e9",
+    "absbox/tests/benchmark/china/scenario/rates.json_kw.md": "0cbc0753ecb9ac783766c8dbe664dde37d88ea1db969a6eef738d40bcac552b9",
+    "absbox/tests/benchmark/china/scenario/mortgage_empty.json_docs.md": "216fe5e32fb2877948f59a74c65a64430fbe102a7d5b773cde72181270028f41",
+    "absbox/tests/benchmark/china/scenario/rates.json_docs.md": "b0a9f8aab541dafc03be43f76f290821cd22c9e23ab280e72bb4f5f230ebe500",
+    "absbox/tests/benchmark/china/scenario/sub.md": "6b379014c9064beff70bdf88ec20e585d9bf5067d1ddd49ab669ecccc26b27f8",
+    "absbox/tests/benchmark/china/resp/test04.out.json_docs.md": "ce9a2ba12486b6f2d4e6acf6b7b6a818d6cb4b0b11931e0929af43300a083832",
+    "absbox/tests/benchmark/china/resp/test02.out.json_docs.md": "d33a213b885ca51e6fbdb33558808868db9af619c5adfdd1ece742616e8db37a",
+    "absbox/tests/benchmark/china/resp/doc.md": "648df34beff1ebb81814076290a38e4bab6f1691b82304b045417118b79d9fb7",
+    "absbox/tests/benchmark/china/resp/test06.out.json_docs.md": "fc7edc0d7a3a0fd710063fd15a1de086474ad8e4e9fe8ddbd429b7d5d092fa63",
+    "absbox/tests/benchmark/china/resp/test03.out.json_kw.md": "3d6f89bc6fa61e3a2297ab0f7521cc64a50d5caeb34bc688aa3cacfb28b75a21",
+    "absbox/tests/benchmark/china/resp/test02.out.json_kw.md": "6cdd5a1ee5f827a86813cc36688ebdaf69750a4d45a688340a20b0eaedbc21e6",
+    "absbox/tests/benchmark/china/resp/test05.out.json_docs.md": "758184c4537de9f3abd4e69d9c6231ddb49616e2dcd252adb436e134e86e1396",
+    "absbox/tests/benchmark/china/resp/index.md": "2f9f190666c36e9dc412106e0801c30551db2f59798e885b14b224b667f706af",
+    "absbox/tests/benchmark/china/resp/test03.out.json_docs.md": "4d88c066de81750cc97e32d4134a39ff2cbb8a9d9e61720b294dd703cfb99fdb",
+    "absbox/tests/benchmark/china/resp/test01.out.json_kw.md": "7cc365b190d875a84d181810571f6ae340bcb1bf7c747892aa322d69faab52a9",
+    "absbox/tests/benchmark/china/resp/test04.out.json_kw.md": "7a70763e2796e222b74d71c306edaa02e2699c3308d4cd05d2618212a8d0ddd5",
+    "absbox/tests/benchmark/china/resp/test06.out.json_kw.md": "21978a87775c50673d2b5ca4b824d959e3793a246b32a69ee51d2d4addb43694",
+    "absbox/tests/benchmark/china/resp/test05.out.json_kw.md": "942194a02f86f98e49290f25d35f19881e392ba7e4c43e2b47b53eea4c396a6c",
+    "absbox/tests/benchmark/china/resp/sub.md": "e6f1b2576ef47f936233811ba32d443e2aed60b5daee205604655203ad92b83b",
+    "absbox/tests/benchmark/china/resp/test01.out.json_docs.md": "82411d76ac0dcb08a91eeef8c6afcc0de38be60a362e34a167968cbcebc16218",
+    "absbox/report_parser/__init__.py_docs.md": "0d0dfeacd99964af3c22feecc5c8029593070ebee9e3325171848ec316e4a1bb",
+    "absbox/report_parser/china.py_docs.md": "87b655d5b5cee03bbb885e9d325755e96b650784fa4f0c84edaaa5a4a0704bd3",
+    "absbox/report_parser/doc.md": "a6a5fc2b1cdc3c70da2e8d054267c5fcad0d53f9c229cd8d2f3580bd59464fbf",
+    "absbox/report_parser/china.py_kw.md": "985856cfcf17c6948265a8bd15b3318fe8f3567d12eb150c8ca531752a33f860",
+    "absbox/report_parser/index.md": "331bc6695bd8805f23e8e22852b0266328f4d1d6fa72a741c01d3b834a476981",
+    "absbox/report_parser/__init__.py_kw.md": "f900a7492099e8e45350258381354e1f5994d7d23239227d9c99b6c51f969159",
+    "absbox/report_parser/sub.md": "40aa2fae2ba8b33644113e5c3d0ccf836aa8fc17d27599c711e43097f6697f72",
+    "absbox/examples/__init__.py_docs.md": "557f17f97bca32a788326ac6906419eece4fc039dd88a767468b84088c316cbd",
+    "absbox/examples/triggerCase.py_docs.md": "aec2d3f88acb7793fffe1250a1c0c4ff50f30bf15cadf213156c39577acb4ce5",
+    "absbox/examples/baseCase.py_kw.md": "1e428d862e3342269ab14db60161c088ff2be652f61b87b3367105ac12e5fa51",
+    "absbox/examples/doc.md": "d81db253f8c8b9b55cb0cbf0bf621b84c2bbdfde5dbb49339de94ae03e16c406",
+    "absbox/examples/mixAssetType.py_docs.md": "8ec56776186dc299c113f9b563f70410ca05422e92037e67ea1bfd0bacbefe12",
+    "absbox/examples/mixAssetType.py_kw.md": "3d68961320d93e2b42f30702bab99d7f744055e3f137829692c9fbb09f549810",
+    "absbox/examples/index.md": "1989bbbca24612b2200126a44ed093eb68d593e2130dfc208b0a13c2e832783f",
+    "absbox/examples/__init__.py_kw.md": "cc2de4ab6619623ee81d774c9a01bb50361519bf3bbfee087162834888650fb8",
+    "absbox/examples/triggerCase.py_kw.md": "fad1dac41feab1c3b5c6dd1bc47b2b358efc89220a322601e485dfd4d8f46b1e",
+    "absbox/examples/baseCase.py_docs.md": "7b34b1ab078164028f2e08d2be162a5f2e44dd1276be92e6cda45d0579a9cad3",
+    "absbox/examples/sub.md": "b98718f774ca53d17289b526eed4ce1d8d24ca218651404c073855344cd43324",
+    "absbox/local/__init__.py_docs.md": "65d4d1291f6567cea35ddadfe133afc6cbc3ab68c4633c39b711f6841f9471af",
+    "absbox/local/component.py_kw.md": "01307484b1bea5c5d678e2a0c8b45b9b50f3450d1754692df129bfbb5f23ef1c",
+    "absbox/local/cf.py_docs.md": "457316d9109cf9c81a8fdecd8fed9a7dd4fda38e7b456fb218f2bfd9e13ce63d",
+    "absbox/local/base.py_docs.md": "51fbcf1a16d01d242650ccd12e8d38217cfadd2f940f0ad7ccf9ec4e4df377cb",
+    "absbox/local/generic.py_kw.md": "41de31c4f87ec3ced3cdf374347fac0eb3437323f015d5cadfa1e702aeba953d",
+    "absbox/local/chart.py_kw.md": "f6b77547f778d3da6be47942b780f77b7d9ef3943b5a5788ef9e08dd70303ba9",
+    "absbox/local/interface.py_docs.md": "8f5fe97c1a613dc0ea9c2cc6d19e66d88a2486a1200a74fc387c12fc114c0cba",
+    "absbox/local/china.py_docs.md": "8024ebcd93cf962a5004c38215836b944118a096564a138b5af6ed6888e378d1",
+    "absbox/local/doc.md": "a106a6b04af83c50d2b50c57df9eb7442d1d892e5ee5cfc6f74e35f391814a5a",
+    "absbox/local/util.py_kw.md": "9079753a97da5c8aa727c07b51d508ab863940930b1787af72e5fb99c4095c05",
+    "absbox/local/chart.py_docs.md": "67621ae5f5e1edbf672ece8d24dbd39c546b1ccbaccf3244cbee08191299ad98",
+    "absbox/local/interface.py_kw.md": "d1700e8eaa428d5ffc07e5cab6d1c2424cd3488a2cbf07111abc94bfd3a5cc13",
+    "absbox/local/china.py_kw.md": "043f2b255a673e828ad5b1a1bcc614fe6f57addcd44052a71cf12c30d0033cc7",
+    "absbox/local/util.py_docs.md": "d4ccbb6f8a27066daaf1eb7291fe72679ce4db8afe5a53ac001b514f96db5a76",
+    "absbox/local/cmp.py_kw.md": "e038c3ab0970508e8c74474a076016f99a15862e1a6afa971165796e1be57a55",
+    "absbox/local/index.md": "2434650baf1106f93868e9cd1c360e89d0cabd0e8e19e89a1bfeb484afabc8ef",
+    "absbox/local/analytics.py_kw.md": "2ad0b8ce0cf55d1efa374d0020c122b406035030cccd318b1b6c4513f248816f",
+    "absbox/local/base.py_kw.md": "2bca1a0d03b2b686d5afeab5a33a65ee7914682d2c8c7b880de84f047fc3a896",
+    "absbox/local/generic.py_docs.md": "04d901b9197668c9bdba694836e14a8f0e3b57f77387d0331aad4fe8b87e6fe5",
+    "absbox/local/__init__.py_kw.md": "f900a7492099e8e45350258381354e1f5994d7d23239227d9c99b6c51f969159",
+    "absbox/local/cf.py_kw.md": "cb7f0663e2b50a01711a60d529ea761ead283ccdcf0fe4c365b9674845134b06",
+    "absbox/local/component.py_docs.md": "767e9fa4da87792521449f018ab51d0461680730d6413444bc827f0f0852521c",
+    "absbox/local/plot.py_docs.md": "1e5c19b6864c6ec537637316256bb8cc6611cfbaf4f526ac0941f1dea4ffe4a0",
+    "absbox/local/cmp.py_docs.md": "76283025bf720e9efcebca6aae73a1b11fe8016c23dfc4537d644173b54b33d4",
+    "absbox/local/plot.py_kw.md": "d15cc8eefd393e58e5d2fbc36afc036bb3e1fa95295e34e99dcb1148769476b0",
+    "absbox/local/sub.md": "1d9ca3c937c1de773fe52176f3d7edf314cf63b3a0668a74872db982d70c5a7c",
+    "absbox/local/analytics.py_docs.md": "d2edb0b976532f2bc2ffa3525bb9e2c6a41d7bbbe19582b3a85a33ee2029736e",
+    "source/doc.md": "bc6c50b378a92fd71009d54504d02b2a7abfe72748237cf6ba7755c11002ccf3",
+    "source/index.md": "c3e4afa4c15979f29e7649e57462a244c5c832bd4a552733fc348cc4cf2a3fad",
+    "source/sub.md": "c3e828d86dac753c55dde8400dec18017e0fdbd177ca4b98b72e8fd4012c1e5d",
+    "source/files/doc.md": "6d0b8c98b0141b22958cf2627778330f30d32692a97c3b320f1279cf3bd264bb",
+    "source/files/index.md": "4a7404d822d8ce215e15485f779a6bf554e7664e33bdde2e212c9bef8905f9c0",
+    "source/files/sub.md": "ed4323ce53fac76e04ae1c024569866c9a067353c646f6f72aeba14cd7b80376",
+    "source/nbsample/doc.md": "47689a8351c491a6a075a98e3ddf8344ec4f0f03f7dc483cf3aa3f2aacf96b11",
+    "source/nbsample/index.md": "83ed830f073415d792fff4ccec5c2b121f9bc9c2b8c685feed50ce8143092a5e",
+    "source/nbsample/sub.md": "7de00468d137af965ac53c83fed8a81b124115870662b6ea49bf5ada86d5301e",
+    "source/img/doc.md": "73a3bba81c5385e936060aed22716ab7d5fa255a52187d4bd1e5fb05f1ff396a",
+    "source/img/index.md": "e37692100188ef83df1a23a81bf6eaae84905e388b12768e7053961db70e3c5c",
+    "source/img/sub.md": "d04760db717ec2db978b6add6432a1de220c5f821b923521c103d3a5189e3439",
+    "source/deal_sample/doc.md": "4147608939b227f4b2a88265646715cab2886994a82dbf67feada8fbd572a9e8",
+    "source/deal_sample/index.md": "7598e3b8a2b0d1166b99fec84641cdb9e1bcb36941b9bc3e400d0dfe6942c06d",
+    "source/deal_sample/sub.md": "34675721b60e590f7c496e22321a131188fe9c2c49ea0a82457d0ac66a0e8351"
+  },
+  "timestamp_end": "2025-11-18T07:59:04.463545"
+}

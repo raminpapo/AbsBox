@@ -1,0 +1,577 @@
+# test06.json - Documentation
+
+## File Metadata
+- **Path**: `absbox/tests/benchmark/china/out/test06.json`
+- **Type**: json
+- **Size**: 11,964 bytes
+- **Lines**: 527
+- **Encoding**: utf-8
+- **Last Modified**: 2025-11-18T07:56:02.506378
+
+## Original Source
+
+```json
+{
+  "tag": "MDeal",
+  "contents": {
+    "dates": {
+      "tag": "CurrentDates",
+      "contents": [
+        [
+          "2022-06-30",
+          "2022-07-26"
+        ],
+        null,
+        "2060-12-01",
+        [
+          "2022-07-31",
+          {
+            "tag": "MonthEnd"
+          }
+        ],
+        [
+          "2022-08-26",
+          {
+            "tag": "DayOfMonth",
+            "contents": 26
+          }
+        ]
+      ]
+    },
+    "name": "\u5efa\u51432017\u5e74\u7b2c\u4e94\u671f\u4e2a\u4eba\u4f4f\u623f\u62b5\u62bc\u8d37\u6b3e\u8d44\u4ea7\u652f\u6301\u8bc1\u5238",
+    "status": {
+      "tag": "Amortizing"
+    },
+    "pool": {
+      "tag": "MultiPool",
+      "contents": {
+        "PoolConsol": {
+          "assets": [
+            {
+              "tag": "Mortgage",
+              "contents": [
+                {
+                  "originBalance": 120,
+                  "originRate": {
+                    "tag": "Floater",
+                    "contents": [
+                      "DC_ACT_365F",
+                      "LPR5Y",
+                      0.01,
+                      0.085,
+                      {
+                        "tag": "MonthEnd"
+                      },
+                      null,
+                      null,
+                      null
+                    ]
+                  },
+                  "originTerm": 209,
+                  "period": "Monthly",
+                  "startDate": "2013-04-28",
+                  "prinType": {
+                    "tag": "Even"
+                  },
+                  "prepaymentPenalty": null,
+                  "obligor": null,
+                  "tag": "MortgageOriginalInfo"
+                },
+                2261042196.13,
+                0.0444,
+                106,
+                null,
+                {
+                  "tag": "Current"
+                }
+              ]
+            }
+          ],
+          "asOfDate": "2022-06-30",
+          "issuanceStat": {
+            "IssuanceBalance": 7573626700,
+            "HistoryDefaults": 81403764.08
+          },
+          "futureCf": null,
+          "futureScheduleCf": null,
+          "extendPeriods": {
+            "tag": "MonthEnd"
+          }
+        }
+      }
+    },
+    "bonds": {
+      "A1": {
+        "bndName": "A1",
+        "bndBalance": 0.0,
+        "bndRate": 0.051,
+        "bndOriginInfo": {
+          "originBalance": 2903000000.0,
+          "originDate": "2020-01-03",
+          "originRate": 0.051,
+          "maturityDate": null
+        },
+        "bndInterestInfo": {
+          "tag": "Floater",
+          "contents": [
+            0.051,
+            "LPR5Y",
+            0.012,
+            {
+              "tag": "MonthDayOfYear",
+              "contents": [
+                3,
+                1
+              ]
+            },
+            "DC_ACT_365F",
+            null,
+            null
+          ]
+        },
+        "bndType": {
+          "tag": "Sequential"
+        },
+        "bndDuePrin": 0,
+        "bndDueInt": 0,
+        "bndDueIntOverInt": 0,
+        "bndDueIntDate": null,
+        "bndStepUp": null,
+        "bndLastIntPayDate": null,
+        "bndStmt": null,
+        "tag": "Bond"
+      },
+      "A2": {
+        "bndName": "A2",
+        "bndBalance": 0.0,
+        "bndRate": 0.051,
+        "bndOriginInfo": {
+          "originBalance": 2903000000.0,
+          "originDate": "2020-01-03",
+          "originRate": 0.051,
+          "maturityDate": null
+        },
+        "bndInterestInfo": {
+          "tag": "Floater",
+          "contents": [
+            0.051,
+            "LPR5Y",
+            0.012,
+            {
+              "tag": "MonthDayOfYear",
+              "contents": [
+                3,
+                1
+              ]
+            },
+            "DC_ACT_365F",
+            null,
+            null
+          ]
+        },
+        "bndType": {
+          "tag": "Sequential"
+        },
+        "bndDuePrin": 0,
+        "bndDueInt": 0,
+        "bndDueIntOverInt": 0,
+        "bndDueIntDate": null,
+        "bndStepUp": null,
+        "bndLastIntPayDate": null,
+        "bndStmt": null,
+        "tag": "Bond"
+      },
+      "A3": {
+        "bndName": "A3",
+        "bndBalance": 1456725400.0,
+        "bndRate": 0.051,
+        "bndOriginInfo": {
+          "originBalance": 2903000000.0,
+          "originDate": "2020-01-03",
+          "originRate": 0.051,
+          "maturityDate": null
+        },
+        "bndInterestInfo": {
+          "tag": "Floater",
+          "contents": [
+            0.051,
+            "LPR5Y",
+            0.02,
+            {
+              "tag": "MonthDayOfYear",
+              "contents": [
+                3,
+                1
+              ]
+            },
+            "DC_ACT_365F",
+            null,
+            null
+          ]
+        },
+        "bndType": {
+          "tag": "Sequential"
+        },
+        "bndDuePrin": 0,
+        "bndDueInt": 0,
+        "bndDueIntOverInt": 0,
+        "bndDueIntDate": null,
+        "bndStepUp": null,
+        "bndLastIntPayDate": null,
+        "bndStmt": null,
+        "tag": "Bond"
+      },
+      "\u6b21\u7ea7": {
+        "bndName": "\u6b21\u7ea7",
+        "bndBalance": 795626718.16,
+        "bndRate": 0.0,
+        "bndOriginInfo": {
+          "originBalance": 795626718.16,
+          "originDate": "2020-01-03",
+          "originRate": 0.0,
+          "maturityDate": null
+        },
+        "bndInterestInfo": {
+          "tag": "Fix",
+          "contents": [
+            0.0,
+            "DC_ACT_365F"
+          ]
+        },
+        "bndType": {
+          "tag": "Equity"
+        },
+        "bndDuePrin": 0,
+        "bndDueInt": 0,
+        "bndDueIntOverInt": 0,
+        "bndDueIntDate": null,
+        "bndStepUp": null,
+        "bndLastIntPayDate": null,
+        "bndStmt": null,
+        "tag": "Bond"
+      }
+    },
+    "waterfall": {
+      "CleanUp": [
+        {
+          "tag": "LiquidatePool",
+          "contents": [
+            {
+              "tag": "BalanceFactor",
+              "contents": [
+                1.0,
+                0.0
+              ]
+            },
+            "\u6536\u5165\u5206\u8d26\u6237",
+            null
+          ]
+        }
+      ],
+      "EndOfPoolCollection": [
+        {
+          "tag": "CalcFee",
+          "contents": [
+            "\u589e\u503c\u7a0e"
+          ]
+        }
+      ],
+      "DistributionDay Amortizing": [
+        {
+          "tag": "PayFee",
+          "contents": [
+            null,
+            "\u6536\u5165\u5206\u8d26\u6237",
+            [
+              "\u670d\u52a1\u5546\u8d39\u7528"
+            ],
+            null
+          ]
+        },
+        {
+          "tag": "PayFee",
+          "contents": [
+            null,
+            "\u6536\u5165\u5206\u8d26\u6237",
+            [
+              "\u62a5\u9500"
+            ],
+            null
+          ]
+        },
+        {
+          "tag": "AccrueAndPayInt",
+          "contents": [
+            null,
+            "\u6536\u5165\u5206\u8d26\u6237",
+            [
+              "A1",
+              "A2",
+              "A3"
+            ],
+            null
+          ]
+        },
+        {
+          "tag": "PayFee",
+          "contents": [
+            null,
+            "\u6536\u5165\u5206\u8d26\u6237",
+            [
+              "\u670d\u52a1\u5546\u8d39\u7528"
+            ],
+            null
+          ]
+        },
+        {
+          "tag": "PayFee",
+          "contents": [
+            null,
+            "\u6536\u5165\u5206\u8d26\u6237",
+            [
+              "\u62a5\u9500"
+            ],
+            null
+          ]
+        },
+        {
+          "tag": "Transfer",
+          "contents": [
+            null,
+            "\u6536\u5165\u5206\u8d26\u6237",
+            "\u672c\u91d1\u5206\u8d26\u6237",
+            null
+          ]
+        },
+        {
+          "tag": "PayPrin",
+          "contents": [
+            null,
+            "\u672c\u91d1\u5206\u8d26\u6237",
+            [
+              "A1"
+            ],
+            null
+          ]
+        },
+        {
+          "tag": "PayPrin",
+          "contents": [
+            null,
+            "\u672c\u91d1\u5206\u8d26\u6237",
+            [
+              "A2"
+            ],
+            null
+          ]
+        },
+        {
+          "tag": "PayPrin",
+          "contents": [
+            null,
+            "\u672c\u91d1\u5206\u8d26\u6237",
+            [
+              "A3"
+            ],
+            null
+          ]
+        },
+        {
+          "tag": "PayPrin",
+          "contents": [
+            null,
+            "\u672c\u91d1\u5206\u8d26\u6237",
+            [
+              "\u6b21\u7ea7"
+            ],
+            null
+          ]
+        },
+        {
+          "tag": "PayIntResidual",
+          "contents": [
+            null,
+            "\u672c\u91d1\u5206\u8d26\u6237",
+            "\u6b21\u7ea7"
+          ]
+        }
+      ]
+    },
+    "fees": {
+      "\u589e\u503c\u7a0e": {
+        "feeName": "\u589e\u503c\u7a0e",
+        "feeType": {
+          "tag": "TargetBalanceFee",
+          "contents": [
+            {
+              "tag": "Factor",
+              "contents": [
+                {
+                  "tag": "PoolCumCollection",
+                  "contents": [
+                    [
+                      "CollectedInterest"
+                    ],
+                    null
+                  ]
+                },
+                0.0326
+              ]
+            },
+            {
+              "tag": "FeeTxnAmt",
+              "contents": [
+                [
+                  "\u589e\u503c\u7a0e"
+                ],
+                null
+              ]
+            }
+          ]
+        },
+        "feeDueDate": null,
+        "feeDue": 0,
+        "feeArrears": 0,
+        "feeLastPaidDay": null,
+        "feeStart": "2022-06-30"
+      },
+      "\u670d\u52a1\u5546\u8d39\u7528": {
+        "feeName": "\u670d\u52a1\u5546\u8d39\u7528",
+        "feeType": {
+          "tag": "AnnualRateFee",
+          "contents": [
+            {
+              "tag": "CurrentPoolBalance",
+              "contents": null
+            },
+            {
+              "tag": "Constant",
+              "contents": 0.0012
+            }
+          ]
+        },
+        "feeDueDate": null,
+        "feeDue": 0,
+        "feeArrears": 0,
+        "feeLastPaidDay": null,
+        "feeStart": "2022-06-30"
+      },
+      "\u62a5\u9500": {
+        "feeName": "\u62a5\u9500",
+        "feeType": {
+          "tag": "RecurFee",
+          "contents": [
+            {
+              "tag": "MonthFirst"
+            },
+            60000
+          ]
+        },
+        "feeDueDate": null,
+        "feeDue": 0,
+        "feeArrears": 0,
+        "feeLastPaidDay": null,
+        "feeStart": "2022-05-30"
+      }
+    },
+    "accounts": {
+      "\u672c\u91d1\u5206\u8d26\u6237": {
+        "accBalance": 0,
+        "accName": "\u672c\u91d1\u5206\u8d26\u6237",
+        "accType": null,
+        "accInterest": null,
+        "accStmt": null
+      },
+      "\u6536\u5165\u5206\u8d26\u6237": {
+        "accBalance": 0,
+        "accName": "\u6536\u5165\u5206\u8d26\u6237",
+        "accType": null,
+        "accInterest": null,
+        "accStmt": null
+      }
+    },
+    "collects": [
+      {
+        "tag": "Collect",
+        "contents": [
+          null,
+          "CollectedInterest",
+          "\u6536\u5165\u5206\u8d26\u6237"
+        ]
+      },
+      {
+        "tag": "Collect",
+        "contents": [
+          null,
+          "CollectedPrincipal",
+          "\u672c\u91d1\u5206\u8d26\u6237"
+        ]
+      },
+      {
+        "tag": "Collect",
+        "contents": [
+          null,
+          "CollectedPrepayment",
+          "\u672c\u91d1\u5206\u8d26\u6237"
+        ]
+      },
+      {
+        "tag": "Collect",
+        "contents": [
+          null,
+          "CollectedRecoveries",
+          "\u672c\u91d1\u5206\u8d26\u6237"
+        ]
+      }
+    ],
+    "rateSwap": null,
+    "currencySwap": null,
+    "custom": null,
+    "triggers": null,
+    "liqProvider": null,
+    "ledgers": null,
+    "stats": [
+      {},
+      {},
+      {},
+      {}
+    ]
+  }
+}
+```
+
+## High-Level Overview
+
+This file is part of the AbsBox repository. It is a json file located at `absbox/tests/benchmark/china/out/test06.json`.
+
+
+
+## Detailed Analysis
+
+### Structure
+- Total lines: 527
+- File type: json
+
+### Components
+- **Type**: JSON object with 5427 characters
+
+## Usage & Examples
+
+This file can be used by importing or executing it according to its type (json).
+
+## Performance & Security Notes
+
+- File size: 11,964 bytes
+- Consider the encoding (utf-8) when reading this file
+- Review for any hardcoded credentials or sensitive information
+
+## Related Files
+
+This file is part of the repository structure. See the folder index for related files.
+
+## Testing & Execution
+
+Refer to the repository's test suite for usage examples and test cases.
+
+---
+*Generated by Repo Book Generator v1.0.0*

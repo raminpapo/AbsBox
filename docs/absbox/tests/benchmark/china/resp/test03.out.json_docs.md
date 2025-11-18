@@ -1,0 +1,2686 @@
+# test03.out.json - Documentation
+
+## File Metadata
+- **Path**: `absbox/tests/benchmark/china/resp/test03.out.json`
+- **Type**: json
+- **Size**: 65,425 bytes
+- **Lines**: 2,636
+- **Encoding**: utf-8
+- **Last Modified**: 2025-11-18T07:56:02.526378
+
+## Original Source
+
+```json
+{
+  "Right": [
+    {
+      "tag": "MDeal",
+      "contents": {
+        "name": "Split the residual",
+        "status": {
+          "tag": "Amortizing"
+        },
+        "dates": {
+          "tag": "PreClosingDates",
+          "contents": [
+            "2021-03-01",
+            "2021-10-15",
+            null,
+            "2060-12-01",
+            [
+              "2021-10-15",
+              {
+                "tag": "MonthEnd"
+              }
+            ],
+            [
+              "2021-11-26",
+              {
+                "tag": "DayOfMonth",
+                "contents": 26
+              }
+            ]
+          ]
+        },
+        "accounts": {
+          "\u8d26\u623701": {
+            "accBalance": 0,
+            "accName": "\u8d26\u623701",
+            "accInterest": null,
+            "accType": null,
+            "accStmt": [
+              {
+                "tag": "AccTxn",
+                "contents": [
+                  "2021-10-15",
+                  0,
+                  0,
+                  "<Pool:CollectedInterest>"
+                ]
+              },
+              {
+                "tag": "AccTxn",
+                "contents": [
+                  "2021-10-15",
+                  0,
+                  0,
+                  "<Pool:CollectedPrincipal>"
+                ]
+              },
+              {
+                "tag": "AccTxn",
+                "contents": [
+                  "2021-10-15",
+                  0,
+                  0,
+                  "<Pool:CollectedPrepayment>"
+                ]
+              },
+              {
+                "tag": "AccTxn",
+                "contents": [
+                  "2021-10-15",
+                  0,
+                  0,
+                  "<Pool:CollectedRecoveries>"
+                ]
+              },
+              {
+                "tag": "AccTxn",
+                "contents": [
+                  "2021-10-31",
+                  0,
+                  0,
+                  "<Pool:CollectedInterest>"
+                ]
+              },
+              {
+                "tag": "AccTxn",
+                "contents": [
+                  "2021-10-31",
+                  0,
+                  0,
+                  "<Pool:CollectedPrincipal>"
+                ]
+              },
+              {
+                "tag": "AccTxn",
+                "contents": [
+                  "2021-10-31",
+                  0,
+                  0,
+                  "<Pool:CollectedPrepayment>"
+                ]
+              },
+              {
+                "tag": "AccTxn",
+                "contents": [
+                  "2021-10-31",
+                  0,
+                  0,
+                  "<Pool:CollectedRecoveries>"
+                ]
+              },
+              {
+                "tag": "AccTxn",
+                "contents": [
+                  "2021-11-30",
+                  0,
+                  0,
+                  "<Pool:CollectedInterest>"
+                ]
+              },
+              {
+                "tag": "AccTxn",
+                "contents": [
+                  "2021-11-30",
+                  0,
+                  0,
+                  "<Pool:CollectedPrincipal>"
+                ]
+              },
+              {
+                "tag": "AccTxn",
+                "contents": [
+                  "2021-11-30",
+                  0,
+                  0,
+                  "<Pool:CollectedPrepayment>"
+                ]
+              },
+              {
+                "tag": "AccTxn",
+                "contents": [
+                  "2021-11-30",
+                  0,
+                  0,
+                  "<Pool:CollectedRecoveries>"
+                ]
+              },
+              {
+                "tag": "AccTxn",
+                "contents": [
+                  "2021-12-31",
+                  0,
+                  0,
+                  "<Pool:CollectedInterest>"
+                ]
+              },
+              {
+                "tag": "AccTxn",
+                "contents": [
+                  "2021-12-31",
+                  0,
+                  0,
+                  "<Pool:CollectedPrincipal>"
+                ]
+              },
+              {
+                "tag": "AccTxn",
+                "contents": [
+                  "2021-12-31",
+                  0,
+                  0,
+                  "<Pool:CollectedPrepayment>"
+                ]
+              },
+              {
+                "tag": "AccTxn",
+                "contents": [
+                  "2021-12-31",
+                  0,
+                  0,
+                  "<Pool:CollectedRecoveries>"
+                ]
+              },
+              {
+                "tag": "AccTxn",
+                "contents": [
+                  "2022-01-31",
+                  0,
+                  0,
+                  "<Pool:CollectedInterest>"
+                ]
+              },
+              {
+                "tag": "AccTxn",
+                "contents": [
+                  "2022-01-31",
+                  0,
+                  0,
+                  "<Pool:CollectedPrincipal>"
+                ]
+              },
+              {
+                "tag": "AccTxn",
+                "contents": [
+                  "2022-01-31",
+                  0,
+                  0,
+                  "<Pool:CollectedPrepayment>"
+                ]
+              },
+              {
+                "tag": "AccTxn",
+                "contents": [
+                  "2022-01-31",
+                  0,
+                  0,
+                  "<Pool:CollectedRecoveries>"
+                ]
+              },
+              {
+                "tag": "AccTxn",
+                "contents": [
+                  "2022-02-28",
+                  0,
+                  0,
+                  "<Pool:CollectedInterest>"
+                ]
+              },
+              {
+                "tag": "AccTxn",
+                "contents": [
+                  "2022-02-28",
+                  0,
+                  0,
+                  "<Pool:CollectedPrincipal>"
+                ]
+              },
+              {
+                "tag": "AccTxn",
+                "contents": [
+                  "2022-02-28",
+                  0,
+                  0,
+                  "<Pool:CollectedPrepayment>"
+                ]
+              },
+              {
+                "tag": "AccTxn",
+                "contents": [
+                  "2022-02-28",
+                  0,
+                  0,
+                  "<Pool:CollectedRecoveries>"
+                ]
+              },
+              {
+                "tag": "AccTxn",
+                "contents": [
+                  "2022-03-31",
+                  1.18,
+                  1.18,
+                  "<Pool:CollectedInterest>"
+                ]
+              },
+              {
+                "tag": "AccTxn",
+                "contents": [
+                  "2022-03-31",
+                  19.02,
+                  17.84,
+                  "<Pool:CollectedPrincipal>"
+                ]
+              },
+              {
+                "tag": "AccTxn",
+                "contents": [
+                  "2022-03-31",
+                  20.46,
+                  1.44,
+                  "<Pool:CollectedPrepayment>"
+                ]
+              },
+              {
+                "tag": "AccTxn",
+                "contents": [
+                  "2022-03-31",
+                  20.46,
+                  0,
+                  "<Pool:CollectedRecoveries>"
+                ]
+              },
+              {
+                "tag": "AccTxn",
+                "contents": [
+                  "2022-04-26",
+                  16.76,
+                  -3.7,
+                  "<PayInt:A1>"
+                ]
+              },
+              {
+                "tag": "AccTxn",
+                "contents": [
+                  "2022-04-26",
+                  0,
+                  -16.76,
+                  "<PayPrin:A1>"
+                ]
+              },
+              {
+                "tag": "AccTxn",
+                "contents": [
+                  "2022-04-30",
+                  0.66,
+                  0.66,
+                  "<Pool:CollectedInterest>"
+                ]
+              },
+              {
+                "tag": "AccTxn",
+                "contents": [
+                  "2022-04-30",
+                  18.33,
+                  17.67,
+                  "<Pool:CollectedPrincipal>"
+                ]
+              },
+              {
+                "tag": "AccTxn",
+                "contents": [
+                  "2022-04-30",
+                  19.75,
+                  1.42,
+                  "<Pool:CollectedPrepayment>"
+                ]
+              },
+              {
+                "tag": "AccTxn",
+                "contents": [
+                  "2022-04-30",
+                  19.75,
+                  0,
+                  "<Pool:CollectedRecoveries>"
+                ]
+              },
+              {
+                "tag": "AccTxn",
+                "contents": [
+                  "2022-05-26",
+                  19.28,
+                  -0.47,
+                  "<PayInt:A1>"
+                ]
+              },
+              {
+                "tag": "AccTxn",
+                "contents": [
+                  "2022-05-26",
+                  0,
+                  -19.28,
+                  "<PayPrin:A1>"
+                ]
+              },
+              {
+                "tag": "AccTxn",
+                "contents": [
+                  "2022-05-31",
+                  0.58,
+                  0.58,
+                  "<Pool:CollectedInterest>"
+                ]
+              },
+              {
+                "tag": "AccTxn",
+                "contents": [
+                  "2022-05-31",
+                  18.08,
+                  17.5,
+                  "<Pool:CollectedPrincipal>"
+                ]
+              },
+              {
+                "tag": "AccTxn",
+                "contents": [
+                  "2022-05-31",
+                  19.29,
+                  1.21,
+                  "<Pool:CollectedPrepayment>"
+                ]
+              },
+              {
+                "tag": "AccTxn",
+                "contents": [
+                  "2022-05-31",
+                  19.29,
+                  0,
+                  "<Pool:CollectedRecoveries>"
+                ]
+              },
+              {
+                "tag": "AccTxn",
+                "contents": [
+                  "2022-06-26",
+                  18.91,
+                  -0.38,
+                  "<PayInt:A1>"
+                ]
+              },
+              {
+                "tag": "AccTxn",
+                "contents": [
+                  "2022-06-26",
+                  0,
+                  -18.91,
+                  "<PayPrin:A1>"
+                ]
+              },
+              {
+                "tag": "AccTxn",
+                "contents": [
+                  "2022-06-30",
+                  0.5,
+                  0.5,
+                  "<Pool:CollectedInterest>"
+                ]
+              },
+              {
+                "tag": "AccTxn",
+                "contents": [
+                  "2022-06-30",
+                  17.83,
+                  17.33,
+                  "<Pool:CollectedPrincipal>"
+                ]
+              },
+              {
+                "tag": "AccTxn",
+                "contents": [
+                  "2022-06-30",
+                  18.92,
+                  1.09,
+                  "<Pool:CollectedPrepayment>"
+                ]
+              },
+              {
+                "tag": "AccTxn",
+                "contents": [
+                  "2022-06-30",
+                  18.92,
+                  0,
+                  "<Pool:CollectedRecoveries>"
+                ]
+              },
+              {
+                "tag": "AccTxn",
+                "contents": [
+                  "2022-07-26",
+                  18.67,
+                  -0.25,
+                  "<PayInt:A1>"
+                ]
+              },
+              {
+                "tag": "AccTxn",
+                "contents": [
+                  "2022-07-26",
+                  0,
+                  -18.67,
+                  "<PayPrin:A1>"
+                ]
+              },
+              {
+                "tag": "AccTxn",
+                "contents": [
+                  "2022-07-31",
+                  0.42,
+                  0.42,
+                  "<Pool:CollectedInterest>"
+                ]
+              },
+              {
+                "tag": "AccTxn",
+                "contents": [
+                  "2022-07-31",
+                  17.59,
+                  17.17,
+                  "<Pool:CollectedPrincipal>"
+                ]
+              },
+              {
+                "tag": "AccTxn",
+                "contents": [
+                  "2022-07-31",
+                  18.48,
+                  0.89,
+                  "<Pool:CollectedPrepayment>"
+                ]
+              },
+              {
+                "tag": "AccTxn",
+                "contents": [
+                  "2022-07-31",
+                  18.48,
+                  0,
+                  "<Pool:CollectedRecoveries>"
+                ]
+              },
+              {
+                "tag": "AccTxn",
+                "contents": [
+                  "2022-08-26",
+                  18.33,
+                  -0.15,
+                  "<PayInt:A1>"
+                ]
+              },
+              {
+                "tag": "AccTxn",
+                "contents": [
+                  "2022-08-26",
+                  0,
+                  -18.33,
+                  "<PayPrin:A1>"
+                ]
+              },
+              {
+                "tag": "AccTxn",
+                "contents": [
+                  "2022-08-31",
+                  0.35,
+                  0.35,
+                  "<Pool:CollectedInterest>"
+                ]
+              },
+              {
+                "tag": "AccTxn",
+                "contents": [
+                  "2022-08-31",
+                  17.36,
+                  17.01,
+                  "<Pool:CollectedPrincipal>"
+                ]
+              },
+              {
+                "tag": "AccTxn",
+                "contents": [
+                  "2022-08-31",
+                  18.12,
+                  0.76,
+                  "<Pool:CollectedPrepayment>"
+                ]
+              },
+              {
+                "tag": "AccTxn",
+                "contents": [
+                  "2022-08-31",
+                  18.12,
+                  0,
+                  "<Pool:CollectedRecoveries>"
+                ]
+              },
+              {
+                "tag": "AccTxn",
+                "contents": [
+                  "2022-09-26",
+                  18.08,
+                  -0.04,
+                  "<PayInt:A1>"
+                ]
+              },
+              {
+                "tag": "AccTxn",
+                "contents": [
+                  "2022-09-26",
+                  10.03,
+                  -8.05,
+                  "<PayPrin:A1>"
+                ]
+              },
+              {
+                "tag": "AccTxn",
+                "contents": [
+                  "2022-09-26",
+                  0,
+                  -10.03,
+                  "<PayPrin:B>"
+                ]
+              },
+              {
+                "tag": "AccTxn",
+                "contents": [
+                  "2022-09-30",
+                  0.28,
+                  0.28,
+                  "<Pool:CollectedInterest>"
+                ]
+              },
+              {
+                "tag": "AccTxn",
+                "contents": [
+                  "2022-09-30",
+                  17.13,
+                  16.85,
+                  "<Pool:CollectedPrincipal>"
+                ]
+              },
+              {
+                "tag": "AccTxn",
+                "contents": [
+                  "2022-09-30",
+                  17.73,
+                  0.6,
+                  "<Pool:CollectedPrepayment>"
+                ]
+              },
+              {
+                "tag": "AccTxn",
+                "contents": [
+                  "2022-09-30",
+                  17.73,
+                  0,
+                  "<Pool:CollectedRecoveries>"
+                ]
+              },
+              {
+                "tag": "AccTxn",
+                "contents": [
+                  "2022-10-26",
+                  7.76,
+                  -9.97,
+                  "<PayPrin:B>"
+                ]
+              },
+              {
+                "tag": "AccTxn",
+                "contents": [
+                  "2022-10-26",
+                  0,
+                  -7.76,
+                  "<PayYield:B>"
+                ]
+              },
+              {
+                "tag": "AccTxn",
+                "contents": [
+                  "2022-10-31",
+                  0.2,
+                  0.2,
+                  "<Pool:CollectedInterest>"
+                ]
+              },
+              {
+                "tag": "AccTxn",
+                "contents": [
+                  "2022-10-31",
+                  16.89,
+                  16.69,
+                  "<Pool:CollectedPrincipal>"
+                ]
+              },
+              {
+                "tag": "AccTxn",
+                "contents": [
+                  "2022-10-31",
+                  17.32,
+                  0.43,
+                  "<Pool:CollectedPrepayment>"
+                ]
+              },
+              {
+                "tag": "AccTxn",
+                "contents": [
+                  "2022-10-31",
+                  17.32,
+                  0,
+                  "<Pool:CollectedRecoveries>"
+                ]
+              },
+              {
+                "tag": "AccTxn",
+                "contents": [
+                  "2022-11-26",
+                  0,
+                  -17.32,
+                  "<PayYield:B>"
+                ]
+              },
+              {
+                "tag": "AccTxn",
+                "contents": [
+                  "2022-11-30",
+                  0.13,
+                  0.13,
+                  "<Pool:CollectedInterest>"
+                ]
+              },
+              {
+                "tag": "AccTxn",
+                "contents": [
+                  "2022-11-30",
+                  16.67,
+                  16.54,
+                  "<Pool:CollectedPrincipal>"
+                ]
+              },
+              {
+                "tag": "AccTxn",
+                "contents": [
+                  "2022-11-30",
+                  16.96,
+                  0.29,
+                  "<Pool:CollectedPrepayment>"
+                ]
+              },
+              {
+                "tag": "AccTxn",
+                "contents": [
+                  "2022-11-30",
+                  16.96,
+                  0,
+                  "<Pool:CollectedRecoveries>"
+                ]
+              },
+              {
+                "tag": "AccTxn",
+                "contents": [
+                  "2022-12-26",
+                  0,
+                  -16.96,
+                  "<PayYield:B>"
+                ]
+              },
+              {
+                "tag": "AccTxn",
+                "contents": [
+                  "2022-12-31",
+                  0.06,
+                  0.06,
+                  "<Pool:CollectedInterest>"
+                ]
+              },
+              {
+                "tag": "AccTxn",
+                "contents": [
+                  "2022-12-31",
+                  16.45,
+                  16.39,
+                  "<Pool:CollectedPrincipal>"
+                ]
+              },
+              {
+                "tag": "AccTxn",
+                "contents": [
+                  "2022-12-31",
+                  16.59,
+                  0.14,
+                  "<Pool:CollectedPrepayment>"
+                ]
+              },
+              {
+                "tag": "AccTxn",
+                "contents": [
+                  "2022-12-31",
+                  16.59,
+                  0,
+                  "<Pool:CollectedRecoveries>"
+                ]
+              },
+              {
+                "tag": "AccTxn",
+                "contents": [
+                  "2023-01-26",
+                  0,
+                  -16.59,
+                  "<PayYield:B>"
+                ]
+              },
+              {
+                "tag": "AccTxn",
+                "contents": [
+                  "2023-01-31",
+                  0,
+                  0,
+                  "<Liquidation:>"
+                ]
+              }
+            ]
+          }
+        },
+        "fees": {
+          "\u670d\u52a1\u5546\u8d39\u7528": {
+            "feeName": "\u670d\u52a1\u5546\u8d39\u7528",
+            "feeType": {
+              "tag": "FixFee",
+              "contents": 25
+            },
+            "feeStart": "2021-10-15",
+            "feeDue": 25,
+            "feeDueDate": "2021-10-15",
+            "feeArrears": 0,
+            "feeLastPaidDay": "2023-01-31",
+            "feeStmt": [
+              {
+                "tag": "ExpTxn",
+                "contents": [
+                  "2023-01-31",
+                  25,
+                  0,
+                  0,
+                  "<PayFee:\u670d\u52a1\u5546\u8d39\u7528>"
+                ]
+              }
+            ]
+          }
+        },
+        "bonds": {
+          "A1": {
+            "tag": "Bond",
+            "bndName": "A1",
+            "bndType": {
+              "tag": "Sequential"
+            },
+            "bndOriginInfo": {
+              "originBalance": 100,
+              "originDate": "2020-01-03",
+              "originRate": {
+                "numerator": 7,
+                "denominator": 100
+              },
+              "maturityDate": null
+            },
+            "bndInterestInfo": {
+              "tag": "Fix",
+              "contents": [
+                0.08,
+                "DC_ACT_365F"
+              ]
+            },
+            "bndStepUp": null,
+            "bndBalance": 0,
+            "bndRate": 0.07,
+            "bndDuePrin": 0,
+            "bndDueInt": 0,
+            "bndDueIntOverInt": 0,
+            "bndDueIntDate": "2023-01-26",
+            "bndLastIntPay": "2022-09-26",
+            "bndLastPrinPay": null,
+            "bndStmt": [
+              {
+                "tag": "BondTxn",
+                "contents": [
+                  "2022-04-26",
+                  83.24,
+                  3.7,
+                  16.76,
+                  0.07,
+                  20.46,
+                  0,
+                  0,
+                  0.8324,
+                  [
+                    "<PayInt:A1>",
+                    "<PayPrin:A1>"
+                  ]
+                ]
+              },
+              {
+                "tag": "BondTxn",
+                "contents": [
+                  "2022-05-26",
+                  63.96,
+                  0.47,
+                  19.28,
+                  0.07,
+                  19.75,
+                  0,
+                  0,
+                  0.6396,
+                  [
+                    "<PayInt:A1>",
+                    "<PayPrin:A1>"
+                  ]
+                ]
+              },
+              {
+                "tag": "BondTxn",
+                "contents": [
+                  "2022-06-26",
+                  45.05,
+                  0.38,
+                  18.91,
+                  0.07,
+                  19.29,
+                  0,
+                  0,
+                  0.4505,
+                  [
+                    "<PayInt:A1>",
+                    "<PayPrin:A1>"
+                  ]
+                ]
+              },
+              {
+                "tag": "BondTxn",
+                "contents": [
+                  "2022-07-26",
+                  26.38,
+                  0.25,
+                  18.67,
+                  0.07,
+                  18.92,
+                  0,
+                  0,
+                  0.2638,
+                  [
+                    "<PayInt:A1>",
+                    "<PayPrin:A1>"
+                  ]
+                ]
+              },
+              {
+                "tag": "BondTxn",
+                "contents": [
+                  "2022-08-26",
+                  8.05,
+                  0.15,
+                  18.33,
+                  0.07,
+                  18.48,
+                  0,
+                  0,
+                  0.0805,
+                  [
+                    "<PayInt:A1>",
+                    "<PayPrin:A1>"
+                  ]
+                ]
+              },
+              {
+                "tag": "BondTxn",
+                "contents": [
+                  "2022-09-26",
+                  0,
+                  0.04,
+                  8.05,
+                  0.07,
+                  8.09,
+                  0,
+                  0,
+                  0.0,
+                  [
+                    "<PayInt:A1>",
+                    "<PayPrin:A1>"
+                  ]
+                ]
+              }
+            ]
+          },
+          "B": {
+            "tag": "Bond",
+            "bndName": "B",
+            "bndType": {
+              "tag": "Equity"
+            },
+            "bndOriginInfo": {
+              "originBalance": 100,
+              "originDate": "2020-01-03",
+              "originRate": {
+                "numerator": 7,
+                "denominator": 100
+              },
+              "maturityDate": null
+            },
+            "bndInterestInfo": {
+              "tag": "Fix",
+              "contents": [
+                0,
+                "DC_ACT_365F"
+              ]
+            },
+            "bndStepUp": null,
+            "bndBalance": 0,
+            "bndRate": 0,
+            "bndDuePrin": 0,
+            "bndDueInt": 0,
+            "bndDueIntOverInt": 0,
+            "bndDueIntDate": null,
+            "bndLastIntPay": null,
+            "bndLastPrinPay": null,
+            "bndStmt": [
+              {
+                "tag": "BondTxn",
+                "contents": [
+                  "2021-11-26",
+                  20,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0.2,
+                  "<PayYield:B>"
+                ]
+              },
+              {
+                "tag": "BondTxn",
+                "contents": [
+                  "2021-12-26",
+                  20,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0.2,
+                  "<PayYield:B>"
+                ]
+              },
+              {
+                "tag": "BondTxn",
+                "contents": [
+                  "2022-01-26",
+                  20,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0.2,
+                  "<PayYield:B>"
+                ]
+              },
+              {
+                "tag": "BondTxn",
+                "contents": [
+                  "2022-02-26",
+                  20,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0.2,
+                  "<PayYield:B>"
+                ]
+              },
+              {
+                "tag": "BondTxn",
+                "contents": [
+                  "2022-03-26",
+                  20,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0.2,
+                  "<PayYield:B>"
+                ]
+              },
+              {
+                "tag": "BondTxn",
+                "contents": [
+                  "2022-04-26",
+                  20,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0.2,
+                  "<PayYield:B>"
+                ]
+              },
+              {
+                "tag": "BondTxn",
+                "contents": [
+                  "2022-05-26",
+                  20,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0.2,
+                  "<PayYield:B>"
+                ]
+              },
+              {
+                "tag": "BondTxn",
+                "contents": [
+                  "2022-06-26",
+                  20,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0.2,
+                  "<PayYield:B>"
+                ]
+              },
+              {
+                "tag": "BondTxn",
+                "contents": [
+                  "2022-07-26",
+                  20,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0.2,
+                  "<PayYield:B>"
+                ]
+              },
+              {
+                "tag": "BondTxn",
+                "contents": [
+                  "2022-08-26",
+                  20,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0.2,
+                  "<PayYield:B>"
+                ]
+              },
+              {
+                "tag": "BondTxn",
+                "contents": [
+                  "2022-09-26",
+                  9.97,
+                  0,
+                  10.03,
+                  0,
+                  10.03,
+                  0,
+                  0,
+                  0.0997,
+                  [
+                    "<PayPrin:B>",
+                    "<PayYield:B>"
+                  ]
+                ]
+              },
+              {
+                "tag": "BondTxn",
+                "contents": [
+                  "2022-10-26",
+                  0,
+                  7.76,
+                  9.97,
+                  0,
+                  17.73,
+                  0,
+                  0,
+                  0.0,
+                  [
+                    "<PayPrin:B>",
+                    "<PayYield:B>"
+                  ]
+                ]
+              },
+              {
+                "tag": "BondTxn",
+                "contents": [
+                  "2022-11-26",
+                  0,
+                  17.32,
+                  0,
+                  0,
+                  17.32,
+                  0,
+                  0,
+                  0.0,
+                  "<PayYield:B>"
+                ]
+              },
+              {
+                "tag": "BondTxn",
+                "contents": [
+                  "2022-12-26",
+                  0,
+                  16.96,
+                  0,
+                  0,
+                  16.96,
+                  0,
+                  0,
+                  0.0,
+                  "<PayYield:B>"
+                ]
+              },
+              {
+                "tag": "BondTxn",
+                "contents": [
+                  "2023-01-26",
+                  0,
+                  16.59,
+                  0,
+                  0,
+                  16.59,
+                  0,
+                  0,
+                  0.0,
+                  "<PayYield:B>"
+                ]
+              },
+              {
+                "tag": "BondTxn",
+                "contents": [
+                  "2023-01-31",
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0.0,
+                  "<PayYield:B>"
+                ]
+              }
+            ]
+          }
+        },
+        "pool": {
+          "tag": "MultiPool",
+          "contents": {
+            "PoolConsol": {
+              "assets": [
+                {
+                  "tag": "Mortgage",
+                  "contents": [
+                    {
+                      "tag": "MortgageOriginalInfo",
+                      "originBalance": 120,
+                      "originRate": {
+                        "tag": "Floater",
+                        "contents": [
+                          "DC_ACT_365F",
+                          "LPR5Y",
+                          0.01,
+                          0.085,
+                          {
+                            "tag": "MonthEnd"
+                          },
+                          null,
+                          null,
+                          null
+                        ]
+                      },
+                      "originTerm": 30,
+                      "period": "Monthly",
+                      "startDate": "2020-06-01",
+                      "prinType": {
+                        "tag": "Even"
+                      },
+                      "prepaymentPenalty": null,
+                      "obligor": null
+                    },
+                    180,
+                    0.08,
+                    10,
+                    null,
+                    {
+                      "tag": "Current"
+                    }
+                  ]
+                }
+              ],
+              "futureCf": [
+                {
+                  "tag": "CashFlowFrame",
+                  "contents": [
+                    [
+                      180,
+                      "2021-03-01",
+                      null
+                    ],
+                    [
+                      {
+                        "tag": "MortgageFlow",
+                        "contents": [
+                          "2021-10-15",
+                          180,
+                          0,
+                          0,
+                          0,
+                          0,
+                          0,
+                          0,
+                          0.08,
+                          null,
+                          null,
+                          null
+                        ]
+                      },
+                      {
+                        "tag": "MortgageFlow",
+                        "contents": [
+                          "2021-10-31",
+                          180,
+                          0,
+                          0,
+                          0,
+                          0,
+                          0,
+                          0,
+                          0.08,
+                          null,
+                          null,
+                          [
+                            0,
+                            0,
+                            0,
+                            0,
+                            0,
+                            0
+                          ]
+                        ]
+                      },
+                      {
+                        "tag": "MortgageFlow",
+                        "contents": [
+                          "2021-11-30",
+                          180,
+                          0,
+                          0,
+                          0,
+                          0,
+                          0,
+                          0,
+                          0.08,
+                          null,
+                          null,
+                          [
+                            0,
+                            0,
+                            0,
+                            0,
+                            0,
+                            0
+                          ]
+                        ]
+                      },
+                      {
+                        "tag": "MortgageFlow",
+                        "contents": [
+                          "2021-12-31",
+                          180,
+                          0,
+                          0,
+                          0,
+                          0,
+                          0,
+                          0,
+                          0.08,
+                          null,
+                          null,
+                          [
+                            0,
+                            0,
+                            0,
+                            0,
+                            0,
+                            0
+                          ]
+                        ]
+                      },
+                      {
+                        "tag": "MortgageFlow",
+                        "contents": [
+                          "2022-01-31",
+                          180,
+                          0,
+                          0,
+                          0,
+                          0,
+                          0,
+                          0,
+                          0.08,
+                          null,
+                          null,
+                          [
+                            0,
+                            0,
+                            0,
+                            0,
+                            0,
+                            0
+                          ]
+                        ]
+                      },
+                      {
+                        "tag": "MortgageFlow",
+                        "contents": [
+                          "2022-02-28",
+                          180,
+                          0,
+                          0,
+                          0,
+                          0,
+                          0,
+                          0,
+                          0.08,
+                          null,
+                          null,
+                          [
+                            0,
+                            0,
+                            0,
+                            0,
+                            0,
+                            0
+                          ]
+                        ]
+                      },
+                      {
+                        "tag": "MortgageFlow",
+                        "contents": [
+                          "2022-03-31",
+                          160.59,
+                          17.84,
+                          1.18,
+                          1.44,
+                          0.13,
+                          0,
+                          0.13,
+                          0.08,
+                          null,
+                          null,
+                          [
+                            17.84,
+                            1.44,
+                            0,
+                            0.13,
+                            0,
+                            0.13
+                          ]
+                        ]
+                      },
+                      {
+                        "tag": "MortgageFlow",
+                        "contents": [
+                          "2022-04-30",
+                          141.37,
+                          17.67,
+                          0.66,
+                          1.42,
+                          0.13,
+                          0,
+                          0.13,
+                          0.05,
+                          null,
+                          null,
+                          [
+                            35.51,
+                            2.86,
+                            0,
+                            0.26,
+                            0,
+                            0.26
+                          ]
+                        ]
+                      },
+                      {
+                        "tag": "MortgageFlow",
+                        "contents": [
+                          "2022-05-31",
+                          122.55,
+                          17.5,
+                          0.58,
+                          1.21,
+                          0.11,
+                          0,
+                          0.11,
+                          0.05,
+                          null,
+                          null,
+                          [
+                            53.01,
+                            4.07,
+                            0,
+                            0.37,
+                            0,
+                            0.37
+                          ]
+                        ]
+                      },
+                      {
+                        "tag": "MortgageFlow",
+                        "contents": [
+                          "2022-06-30",
+                          104.03,
+                          17.33,
+                          0.5,
+                          1.09,
+                          0.1,
+                          0,
+                          0.1,
+                          0.05,
+                          null,
+                          null,
+                          [
+                            70.34,
+                            5.16,
+                            0,
+                            0.47,
+                            0,
+                            0.47
+                          ]
+                        ]
+                      },
+                      {
+                        "tag": "MortgageFlow",
+                        "contents": [
+                          "2022-07-31",
+                          85.89,
+                          17.17,
+                          0.42,
+                          0.89,
+                          0.08,
+                          0,
+                          0.08,
+                          0.05,
+                          null,
+                          null,
+                          [
+                            87.51,
+                            6.05,
+                            0,
+                            0.55,
+                            0,
+                            0.55
+                          ]
+                        ]
+                      },
+                      {
+                        "tag": "MortgageFlow",
+                        "contents": [
+                          "2022-08-31",
+                          68.05,
+                          17.01,
+                          0.35,
+                          0.76,
+                          0.07,
+                          0,
+                          0.07,
+                          0.05,
+                          null,
+                          null,
+                          [
+                            104.52,
+                            6.81,
+                            0,
+                            0.62,
+                            0,
+                            0.62
+                          ]
+                        ]
+                      },
+                      {
+                        "tag": "MortgageFlow",
+                        "contents": [
+                          "2022-09-30",
+                          50.55,
+                          16.85,
+                          0.28,
+                          0.6,
+                          0.05,
+                          0,
+                          0.05,
+                          0.05,
+                          null,
+                          null,
+                          [
+                            121.37,
+                            7.41,
+                            0,
+                            0.67,
+                            0,
+                            0.67
+                          ]
+                        ]
+                      },
+                      {
+                        "tag": "MortgageFlow",
+                        "contents": [
+                          "2022-10-31",
+                          33.39,
+                          16.69,
+                          0.2,
+                          0.43,
+                          0.04,
+                          0,
+                          0.04,
+                          0.05,
+                          null,
+                          null,
+                          [
+                            138.06,
+                            7.84,
+                            0,
+                            0.71,
+                            0,
+                            0.71
+                          ]
+                        ]
+                      },
+                      {
+                        "tag": "MortgageFlow",
+                        "contents": [
+                          "2022-11-30",
+                          16.54,
+                          16.54,
+                          0.13,
+                          0.29,
+                          0.02,
+                          0,
+                          0.02,
+                          0.05,
+                          null,
+                          null,
+                          [
+                            154.6,
+                            8.13,
+                            0,
+                            0.73,
+                            0,
+                            0.73
+                          ]
+                        ]
+                      },
+                      {
+                        "tag": "MortgageFlow",
+                        "contents": [
+                          "2022-12-31",
+                          0,
+                          16.39,
+                          0.06,
+                          0.14,
+                          0.01,
+                          0,
+                          0.01,
+                          0.05,
+                          null,
+                          null,
+                          [
+                            170.99,
+                            8.27,
+                            0,
+                            0.74,
+                            0,
+                            0.74
+                          ]
+                        ]
+                      }
+                    ]
+                  ]
+                },
+                []
+              ],
+              "futureScheduleCf": null,
+              "asOfDate": "2021-03-01",
+              "issuanceStat": {
+                "IssuanceBalance": 180,
+                "RuntimeCurrentPoolBalance": 0
+              },
+              "extendPeriods": {
+                "tag": "MonthEnd"
+              }
+            }
+          }
+        },
+        "waterfall": {
+          "EndOfPoolCollection": [],
+          "DistributionDay Amortizing": [
+            {
+              "tag": "AccrueAndPayInt",
+              "contents": [
+                null,
+                "\u8d26\u623701",
+                [
+                  "A1"
+                ],
+                null
+              ]
+            },
+            {
+              "tag": "PayPrin",
+              "contents": [
+                null,
+                "\u8d26\u623701",
+                [
+                  "A1"
+                ],
+                null
+              ]
+            },
+            {
+              "tag": "PayPrin",
+              "contents": [
+                null,
+                "\u8d26\u623701",
+                [
+                  "B"
+                ],
+                null
+              ]
+            },
+            {
+              "tag": "PayIntResidual",
+              "contents": [
+                null,
+                "\u8d26\u623701",
+                "B"
+              ]
+            }
+          ],
+          "CleanUp": [
+            {
+              "tag": "LiquidatePool",
+              "contents": [
+                {
+                  "tag": "BalanceFactor",
+                  "contents": [
+                    {
+                      "numerator": 1,
+                      "denominator": 1
+                    },
+                    {
+                      "numerator": 0,
+                      "denominator": 1
+                    }
+                  ]
+                },
+                "\u8d26\u623701",
+                null
+              ]
+            },
+            {
+              "tag": "PayFeeResidual",
+              "contents": [
+                {
+                  "tag": "DuePct",
+                  "contents": {
+                    "numerator": 7,
+                    "denominator": 10
+                  }
+                },
+                "\u8d26\u623701",
+                "\u670d\u52a1\u5546\u8d39\u7528"
+              ]
+            },
+            {
+              "tag": "PayIntResidual",
+              "contents": [
+                null,
+                "\u8d26\u623701",
+                "B"
+              ]
+            }
+          ]
+        },
+        "collects": [
+          {
+            "tag": "Collect",
+            "contents": [
+              null,
+              "CollectedInterest",
+              "\u8d26\u623701"
+            ]
+          },
+          {
+            "tag": "Collect",
+            "contents": [
+              null,
+              "CollectedPrincipal",
+              "\u8d26\u623701"
+            ]
+          },
+          {
+            "tag": "Collect",
+            "contents": [
+              null,
+              "CollectedPrepayment",
+              "\u8d26\u623701"
+            ]
+          },
+          {
+            "tag": "Collect",
+            "contents": [
+              null,
+              "CollectedRecoveries",
+              "\u8d26\u623701"
+            ]
+          }
+        ],
+        "stats": [
+          {},
+          {},
+          {},
+          {
+            "PoolCollectedPeriod": 16,
+            "BondPaidPeriod": 15
+          }
+        ],
+        "liqProvider": null,
+        "rateSwap": null,
+        "rateCap": null,
+        "currencySwap": null,
+        "custom": null,
+        "triggers": null,
+        "ledgers": null
+      }
+    },
+    {
+      "PoolConsol": {
+        "tag": "CashFlowFrame",
+        "contents": [
+          [
+            180,
+            "2021-03-01",
+            null
+          ],
+          [
+            {
+              "tag": "MortgageFlow",
+              "contents": [
+                "2021-10-15",
+                180,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0.08,
+                null,
+                null,
+                null
+              ]
+            },
+            {
+              "tag": "MortgageFlow",
+              "contents": [
+                "2021-10-31",
+                180,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0.08,
+                null,
+                null,
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              ]
+            },
+            {
+              "tag": "MortgageFlow",
+              "contents": [
+                "2021-11-30",
+                180,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0.08,
+                null,
+                null,
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              ]
+            },
+            {
+              "tag": "MortgageFlow",
+              "contents": [
+                "2021-12-31",
+                180,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0.08,
+                null,
+                null,
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              ]
+            },
+            {
+              "tag": "MortgageFlow",
+              "contents": [
+                "2022-01-31",
+                180,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0.08,
+                null,
+                null,
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              ]
+            },
+            {
+              "tag": "MortgageFlow",
+              "contents": [
+                "2022-02-28",
+                180,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0.08,
+                null,
+                null,
+                [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              ]
+            },
+            {
+              "tag": "MortgageFlow",
+              "contents": [
+                "2022-03-31",
+                160.59,
+                17.84,
+                1.18,
+                1.44,
+                0.13,
+                0,
+                0.13,
+                0.08,
+                null,
+                null,
+                [
+                  17.84,
+                  1.44,
+                  0,
+                  0.13,
+                  0,
+                  0.13
+                ]
+              ]
+            },
+            {
+              "tag": "MortgageFlow",
+              "contents": [
+                "2022-04-30",
+                141.37,
+                17.67,
+                0.66,
+                1.42,
+                0.13,
+                0,
+                0.13,
+                0.05,
+                null,
+                null,
+                [
+                  35.51,
+                  2.86,
+                  0,
+                  0.26,
+                  0,
+                  0.26
+                ]
+              ]
+            },
+            {
+              "tag": "MortgageFlow",
+              "contents": [
+                "2022-05-31",
+                122.55,
+                17.5,
+                0.58,
+                1.21,
+                0.11,
+                0,
+                0.11,
+                0.05,
+                null,
+                null,
+                [
+                  53.01,
+                  4.07,
+                  0,
+                  0.37,
+                  0,
+                  0.37
+                ]
+              ]
+            },
+            {
+              "tag": "MortgageFlow",
+              "contents": [
+                "2022-06-30",
+                104.03,
+                17.33,
+                0.5,
+                1.09,
+                0.1,
+                0,
+                0.1,
+                0.05,
+                null,
+                null,
+                [
+                  70.34,
+                  5.16,
+                  0,
+                  0.47,
+                  0,
+                  0.47
+                ]
+              ]
+            },
+            {
+              "tag": "MortgageFlow",
+              "contents": [
+                "2022-07-31",
+                85.89,
+                17.17,
+                0.42,
+                0.89,
+                0.08,
+                0,
+                0.08,
+                0.05,
+                null,
+                null,
+                [
+                  87.51,
+                  6.05,
+                  0,
+                  0.55,
+                  0,
+                  0.55
+                ]
+              ]
+            },
+            {
+              "tag": "MortgageFlow",
+              "contents": [
+                "2022-08-31",
+                68.05,
+                17.01,
+                0.35,
+                0.76,
+                0.07,
+                0,
+                0.07,
+                0.05,
+                null,
+                null,
+                [
+                  104.52,
+                  6.81,
+                  0,
+                  0.62,
+                  0,
+                  0.62
+                ]
+              ]
+            },
+            {
+              "tag": "MortgageFlow",
+              "contents": [
+                "2022-09-30",
+                50.55,
+                16.85,
+                0.28,
+                0.6,
+                0.05,
+                0,
+                0.05,
+                0.05,
+                null,
+                null,
+                [
+                  121.37,
+                  7.41,
+                  0,
+                  0.67,
+                  0,
+                  0.67
+                ]
+              ]
+            },
+            {
+              "tag": "MortgageFlow",
+              "contents": [
+                "2022-10-31",
+                33.39,
+                16.69,
+                0.2,
+                0.43,
+                0.04,
+                0,
+                0.04,
+                0.05,
+                null,
+                null,
+                [
+                  138.06,
+                  7.84,
+                  0,
+                  0.71,
+                  0,
+                  0.71
+                ]
+              ]
+            },
+            {
+              "tag": "MortgageFlow",
+              "contents": [
+                "2022-11-30",
+                16.54,
+                16.54,
+                0.13,
+                0.29,
+                0.02,
+                0,
+                0.02,
+                0.05,
+                null,
+                null,
+                [
+                  154.6,
+                  8.13,
+                  0,
+                  0.73,
+                  0,
+                  0.73
+                ]
+              ]
+            },
+            {
+              "tag": "MortgageFlow",
+              "contents": [
+                "2022-12-31",
+                0,
+                16.39,
+                0.06,
+                0.14,
+                0.01,
+                0,
+                0.01,
+                0.05,
+                null,
+                null,
+                [
+                  170.99,
+                  8.27,
+                  0,
+                  0.74,
+                  0,
+                  0.74
+                ]
+              ]
+            }
+          ]
+        ]
+      }
+    },
+    [
+      {
+        "tag": "BondOutstandingInt",
+        "contents": [
+          "A1",
+          0,
+          100
+        ]
+      },
+      {
+        "tag": "BondOutstandingInt",
+        "contents": [
+          "B",
+          0,
+          20
+        ]
+      },
+      {
+        "tag": "BondOutstanding",
+        "contents": [
+          "A1",
+          0,
+          100
+        ]
+      },
+      {
+        "tag": "BondOutstanding",
+        "contents": [
+          "B",
+          0,
+          20
+        ]
+      },
+      {
+        "tag": "WarningMsg",
+        "contents": "Fee \u670d\u52a1\u5546\u8d39\u7528 is not paid off"
+      },
+      {
+        "tag": "RunningWaterfall",
+        "contents": [
+          "2021-10-15",
+          {
+            "tag": "EndOfPoolCollection"
+          }
+        ]
+      },
+      {
+        "tag": "DealStatusChangeTo",
+        "contents": [
+          "2021-10-15",
+          {
+            "tag": "PreClosing",
+            "contents": {
+              "tag": "Amortizing"
+            }
+          },
+          {
+            "tag": "Amortizing"
+          },
+          "By Deal Close"
+        ]
+      },
+      {
+        "tag": "RunningWaterfall",
+        "contents": [
+          "2021-10-31",
+          {
+            "tag": "EndOfPoolCollection"
+          }
+        ]
+      },
+      {
+        "tag": "RunningWaterfall",
+        "contents": [
+          "2021-11-26",
+          {
+            "tag": "DistributionDay",
+            "contents": {
+              "tag": "Amortizing"
+            }
+          }
+        ]
+      },
+      {
+        "tag": "RunningWaterfall",
+        "contents": [
+          "2021-11-30",
+          {
+            "tag": "EndOfPoolCollection"
+          }
+        ]
+      },
+      {
+        "tag": "RunningWaterfall",
+        "contents": [
+          "2021-12-26",
+          {
+            "tag": "DistributionDay",
+            "contents": {
+              "tag": "Amortizing"
+            }
+          }
+        ]
+      },
+      {
+        "tag": "RunningWaterfall",
+        "contents": [
+          "2021-12-31",
+          {
+            "tag": "EndOfPoolCollection"
+          }
+        ]
+      },
+      {
+        "tag": "RunningWaterfall",
+        "contents": [
+          "2022-01-26",
+          {
+            "tag": "DistributionDay",
+            "contents": {
+              "tag": "Amortizing"
+            }
+          }
+        ]
+      },
+      {
+        "tag": "RunningWaterfall",
+        "contents": [
+          "2022-01-31",
+          {
+            "tag": "EndOfPoolCollection"
+          }
+        ]
+      },
+      {
+        "tag": "RunningWaterfall",
+        "contents": [
+          "2022-02-26",
+          {
+            "tag": "DistributionDay",
+            "contents": {
+              "tag": "Amortizing"
+            }
+          }
+        ]
+      },
+      {
+        "tag": "RunningWaterfall",
+        "contents": [
+          "2022-02-28",
+          {
+            "tag": "EndOfPoolCollection"
+          }
+        ]
+      },
+      {
+        "tag": "RunningWaterfall",
+        "contents": [
+          "2022-03-26",
+          {
+            "tag": "DistributionDay",
+            "contents": {
+              "tag": "Amortizing"
+            }
+          }
+        ]
+      },
+      {
+        "tag": "RunningWaterfall",
+        "contents": [
+          "2022-03-31",
+          {
+            "tag": "EndOfPoolCollection"
+          }
+        ]
+      },
+      {
+        "tag": "RunningWaterfall",
+        "contents": [
+          "2022-04-26",
+          {
+            "tag": "DistributionDay",
+            "contents": {
+              "tag": "Amortizing"
+            }
+          }
+        ]
+      },
+      {
+        "tag": "RunningWaterfall",
+        "contents": [
+          "2022-04-30",
+          {
+            "tag": "EndOfPoolCollection"
+          }
+        ]
+      },
+      {
+        "tag": "RunningWaterfall",
+        "contents": [
+          "2022-05-26",
+          {
+            "tag": "DistributionDay",
+            "contents": {
+              "tag": "Amortizing"
+            }
+          }
+        ]
+      },
+      {
+        "tag": "RunningWaterfall",
+        "contents": [
+          "2022-05-31",
+          {
+            "tag": "EndOfPoolCollection"
+          }
+        ]
+      },
+      {
+        "tag": "RunningWaterfall",
+        "contents": [
+          "2022-06-26",
+          {
+            "tag": "DistributionDay",
+            "contents": {
+              "tag": "Amortizing"
+            }
+          }
+        ]
+      },
+      {
+        "tag": "RunningWaterfall",
+        "contents": [
+          "2022-06-30",
+          {
+            "tag": "EndOfPoolCollection"
+          }
+        ]
+      },
+      {
+        "tag": "RunningWaterfall",
+        "contents": [
+          "2022-07-26",
+          {
+            "tag": "DistributionDay",
+            "contents": {
+              "tag": "Amortizing"
+            }
+          }
+        ]
+      },
+      {
+        "tag": "RunningWaterfall",
+        "contents": [
+          "2022-07-31",
+          {
+            "tag": "EndOfPoolCollection"
+          }
+        ]
+      },
+      {
+        "tag": "RunningWaterfall",
+        "contents": [
+          "2022-08-26",
+          {
+            "tag": "DistributionDay",
+            "contents": {
+              "tag": "Amortizing"
+            }
+          }
+        ]
+      },
+      {
+        "tag": "RunningWaterfall",
+        "contents": [
+          "2022-08-31",
+          {
+            "tag": "EndOfPoolCollection"
+          }
+        ]
+      },
+      {
+        "tag": "RunningWaterfall",
+        "contents": [
+          "2022-09-26",
+          {
+            "tag": "DistributionDay",
+            "contents": {
+              "tag": "Amortizing"
+            }
+          }
+        ]
+      },
+      {
+        "tag": "RunningWaterfall",
+        "contents": [
+          "2022-09-30",
+          {
+            "tag": "EndOfPoolCollection"
+          }
+        ]
+      },
+      {
+        "tag": "RunningWaterfall",
+        "contents": [
+          "2022-10-26",
+          {
+            "tag": "DistributionDay",
+            "contents": {
+              "tag": "Amortizing"
+            }
+          }
+        ]
+      },
+      {
+        "tag": "RunningWaterfall",
+        "contents": [
+          "2022-10-31",
+          {
+            "tag": "EndOfPoolCollection"
+          }
+        ]
+      },
+      {
+        "tag": "RunningWaterfall",
+        "contents": [
+          "2022-11-26",
+          {
+            "tag": "DistributionDay",
+            "contents": {
+              "tag": "Amortizing"
+            }
+          }
+        ]
+      },
+      {
+        "tag": "RunningWaterfall",
+        "contents": [
+          "2022-11-30",
+          {
+            "tag": "EndOfPoolCollection"
+          }
+        ]
+      },
+      {
+        "tag": "RunningWaterfall",
+        "contents": [
+          "2022-12-26",
+          {
+            "tag": "DistributionDay",
+            "contents": {
+              "tag": "Amortizing"
+            }
+          }
+        ]
+      },
+      {
+        "tag": "RunningWaterfall",
+        "contents": [
+          "2022-12-31",
+          {
+            "tag": "EndOfPoolCollection"
+          }
+        ]
+      },
+      {
+        "tag": "RunningWaterfall",
+        "contents": [
+          "2023-01-26",
+          {
+            "tag": "DistributionDay",
+            "contents": {
+              "tag": "Amortizing"
+            }
+          }
+        ]
+      },
+      {
+        "tag": "EndRun",
+        "contents": [
+          "2023-01-31",
+          "No Pool Cashflow/All Account is zero/Not revolving"
+        ]
+      }
+    ],
+    {},
+    {
+      "PoolConsol": [
+        {
+          "tag": "CashFlowFrame",
+          "contents": [
+            [
+              0,
+              "2022-12-31",
+              null
+            ],
+            []
+          ]
+        },
+        [
+          {
+            "tag": "CashFlowFrame",
+            "contents": [
+              [
+                0,
+                "2022-12-31",
+                null
+              ],
+              []
+            ]
+          }
+        ]
+      ]
+    }
+  ]
+}
+```
+
+## High-Level Overview
+
+This file is part of the AbsBox repository. It is a json file located at `absbox/tests/benchmark/china/resp/test03.out.json`.
+
+
+
+## Detailed Analysis
+
+### Structure
+- Total lines: 2,636
+- File type: json
+
+### Components
+- **Type**: JSON object with 21050 characters
+
+## Usage & Examples
+
+This file can be used by importing or executing it according to its type (json).
+
+## Performance & Security Notes
+
+- File size: 65,425 bytes
+- Consider the encoding (utf-8) when reading this file
+- Review for any hardcoded credentials or sensitive information
+
+## Related Files
+
+This file is part of the repository structure. See the folder index for related files.
+
+## Testing & Execution
+
+Refer to the repository's test suite for usage examples and test cases.
+
+---
+*Generated by Repo Book Generator v1.0.0*
